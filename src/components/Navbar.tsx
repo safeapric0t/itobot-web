@@ -1,30 +1,49 @@
+import { useEffect, useState } from "react";
 import { motion } from "motion/react";
-import { Menu, Cpu, Users, Heart, Mail } from "lucide-react";
-import { useState, useEffect } from "react";
-import { Link } from "react-router-dom";
+import { Camera, ClipboardList, Cpu, Heart, Mail, Menu, Users } from "lucide-react";
+import { Link, NavLink, useNavigate } from "react-router-dom";
+
 import { Button } from "@/components/ui/Button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { useTranslations } from "@/i18n/I18nProvider";
+import { appRoutes, navigationRoutes, type AppRouteKey } from "@/i18n/routes";
+import { cn } from "@/lib/utils";
 
-const navLinks = [
-  { name: "Home", href: "/", icon: Cpu },
-  { name: "About Us", href: "/about", icon: Users },
-  { name: "Our Team", href: "/team", icon: Users },
-  { name: "Our Products", href: "/products", icon: Cpu },
-  { name: "Robot", href: "/robot", icon: Cpu },
-  { name: "Sponsors", href: "/sponsors", icon: Heart },
-  { name: "Contact", href: "/contact", icon: Mail },
-];
+import { LanguageSwitcher } from "./LanguageSwitcher";
+
+const navIcons: Record<AppRouteKey, typeof Cpu> = {
+  home: Cpu,
+  about: Users,
+  gallery: Camera,
+  projects: ClipboardList,
+  products: Cpu,
+  sponsors: Heart,
+  contact: Mail,
+  join: Users,
+  adminProjects: Cpu,
+};
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const navigate = useNavigate();
+  const { localizedPath, t } = useTranslations();
 
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20);
     };
+
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  const localizedNavLinks = navigationRoutes.map((route) => ({
+    ...route,
+    href: localizedPath(route.path),
+    label: t(route.labelKey),
+    icon: navIcons[route.key],
+  }));
 
   return (
     <motion.nav
@@ -37,10 +56,13 @@ export function Navbar() {
       }`}
     >
       <div className="container mx-auto flex items-center justify-between px-4">
-        <Link to="/" className="group flex min-w-0 items-center gap-2 sm:gap-3">
+        <Link
+          to={localizedPath(appRoutes.home)}
+          className="group flex min-w-0 items-center gap-2 sm:gap-3"
+        >
           <img
             src="/assets/images/itobot-logo.png"
-            alt="ITOBOT logo"
+            alt={t("navbar.brandLogoAlt")}
             className="h-10 w-auto shrink-0 object-contain drop-shadow-md transition-transform duration-300 group-hover:scale-105 sm:h-12 md:h-14"
           />
           <span className="truncate font-heading text-base font-bold tracking-tight sm:text-lg md:text-xl">
@@ -48,26 +70,36 @@ export function Navbar() {
           </span>
         </Link>
 
-        <div className="hidden items-center gap-8 md:flex">
-          {navLinks.map((link) => (
-            <Link
-              key={link.name}
+        <div className="hidden items-center gap-6 md:flex">
+          {localizedNavLinks.map((link) => (
+            <NavLink
+              key={link.key}
               to={link.href}
-              className="text-sm font-medium transition-colors hover:text-primary"
+              end={link.path === appRoutes.home}
+              className={({ isActive }) =>
+                cn(
+                  "text-sm font-medium transition-colors duration-300 hover:text-cyan-300",
+                  isActive ? "text-primary" : "text-foreground/80",
+                )
+              }
             >
-              {link.name}
-            </Link>
+              {link.label}
+            </NavLink>
           ))}
+
+          <LanguageSwitcher />
+
           <Button
             variant="outline"
-            className="border-primary text-primary hover:bg-primary hover:text-primary-foreground"
+            className="border-primary/30 text-primary hover:bg-primary hover:text-primary-foreground"
+            onClick={() => navigate(localizedPath(appRoutes.join))}
           >
-            Join Us
+            {t("navbar.join")}
           </Button>
         </div>
 
         <div className="shrink-0 md:hidden">
-          <Sheet>
+          <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
             <SheetTrigger asChild>
               <Button
                 variant="ghost"
@@ -77,39 +109,63 @@ export function Navbar() {
                 <Menu className="h-5 w-5" />
               </Button>
             </SheetTrigger>
+
             <SheetContent
               side="right"
               className="w-[88vw] max-w-[360px] border-l border-primary/20 bg-background/95 px-6"
             >
-              <div className="mb-8 mt-10 flex items-center gap-3 border-b border-primary/10 pb-6">
-                <img
-                  src="/assets/images/itobot-logo.png"
-                  alt="ITOBOT logo"
-                  className="h-12 w-auto object-contain"
-                />
-                <div>
-                  <p className="font-heading text-lg font-bold tracking-tight">
-                    ITOBOT <span className="text-primary">6038</span>
-                  </p>
-                  <p className="text-xs uppercase tracking-[0.22em] text-muted-foreground">
-                    FRC Team
-                  </p>
+              <div className="mb-6 mt-10 flex items-center justify-between gap-3 border-b border-primary/10 pb-6">
+                <div className="flex items-center gap-3">
+                  <img
+                    src="/assets/images/itobot-logo.png"
+                    alt={t("navbar.brandLogoAlt")}
+                    className="h-12 w-auto object-contain"
+                  />
+
+                  <div>
+                    <p className="font-heading text-lg font-bold tracking-tight">
+                      ITOBOT <span className="text-primary">6038</span>
+                    </p>
+                    <p className="text-xs uppercase tracking-[0.22em] text-muted-foreground">
+                      {t("navbar.mobileTagline")}
+                    </p>
+                  </div>
                 </div>
+
+                <LanguageSwitcher
+                  onSelect={() => setIsMobileMenuOpen(false)}
+                />
               </div>
 
               <div className="flex flex-col gap-3">
-                {navLinks.map((link) => (
-                  <Link
-                    key={link.name}
+                {localizedNavLinks.map((link) => (
+                  <NavLink
+                    key={link.key}
                     to={link.href}
-                    className="flex items-center gap-4 rounded-2xl border border-primary/10 bg-secondary/15 px-4 py-3 text-base font-medium transition-colors hover:border-primary/30 hover:text-primary"
+                    end={link.path === appRoutes.home}
+                    onClick={() => setIsMobileMenuOpen(false)}
+                    className={({ isActive }) =>
+                      cn(
+                        "flex items-center gap-4 rounded-2xl border px-4 py-3 text-base font-medium transition-colors",
+                        isActive
+                          ? "border-primary/35 bg-primary/10 text-primary"
+                          : "border-primary/10 bg-secondary/15 hover:border-primary/30 hover:text-primary",
+                      )
+                    }
                   >
                     <link.icon className="h-5 w-5 text-primary" />
-                    {link.name}
-                  </Link>
+                    {link.label}
+                  </NavLink>
                 ))}
-                <Button className="mt-4 w-full bg-primary text-primary-foreground">
-                  Join Us
+
+                <Button
+                  className="mt-4 w-full bg-primary text-primary-foreground"
+                  onClick={() => {
+                    setIsMobileMenuOpen(false);
+                    navigate(localizedPath(appRoutes.join));
+                  }}
+                >
+                  {t("navbar.join")}
                 </Button>
               </div>
             </SheetContent>

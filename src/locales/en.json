@@ -1,0 +1,635 @@
+{
+  "common": {
+    "siteName": "ITOBOT 6038",
+    "teamTag": "FRC Team",
+    "languageSwitcherLabel": "Switch language",
+    "languages": {
+      "en": "English",
+      "tr": "Turkish"
+    }
+  },
+  "navbar": {
+    "links": {
+      "home": "Home",
+      "about": "About Us",
+      "team": "Our Team",
+      "gallery": "Gallery",
+      "projects": "Projects",
+      "products": "Our Products",
+      "sponsors": "Sponsors",
+      "contact": "Contact"
+    },
+    "join": "Join Us",
+    "mobileTagline": "FRC Team",
+    "brandLogoAlt": "ITOBOT logo"
+  },
+  "hero": {
+    "badge": "FRC Team 6038",
+    "title": {
+      "lineOne": "ENGINEERING",
+      "lineTwo": "THE FUTURE"
+    },
+    "description": "ITOBOT 6038 moves forward with an innovative, disciplined, and boundary-pushing vision, aiming to raise individuals who do not only consume technology but also create it. Together, we are building the engineers of the future starting today.",
+    "learnMore": "Learn More",
+    "watchVideo": "Watch Video",
+    "heroImageAlt": "ITOBOT robotics team in action"
+  },
+  "sponsors": {
+    "title": "Our Sponsors",
+    "description": "We are grateful for the support of our amazing partners.",
+    "items": [
+      {
+        "name": "Milwaukee",
+        "logo": "/assets/images/sponsors/milwakuee.jpg"
+      },
+      {
+        "name": "CLK Moto Custom",
+        "logo": "/assets/images/sponsors/clkmotocustom.png"
+      },
+      {
+        "name": "ITO",
+        "logo": "/assets/images/sponsors/ito.jpeg"
+      },
+      {
+        "name": "Altay Civata",
+        "logo": "/assets/images/sponsors/altaycivata.png"
+      },
+      {
+        "name": "Nural",
+        "logo": "/assets/images/sponsors/nuralpano.png"
+      }
+    ]
+  },
+  "about": {
+    "team": {
+      "title": "ABOUT",
+      "highlight": "ITOBOT",
+      "paragraphs": [
+        "Founded in 2015 with the support of Samsung Academy, ITOBOT operates as the robotics team of the Istanbul Chamber of Commerce. Since the day we were founded, we have aimed to develop individuals who continuously improve themselves in engineering, technology, and innovation, placing production, research, and solution-oriented thinking at the center of everything we do.",
+        "Through the national and international competitions, projects, and collaborations we take part in, we strengthen not only our technical skills but also our team spirit and leadership abilities. As ITOBOT, our goal is to help train the engineers of the future starting today while creating sustainable, impactful, and inspiring projects."      ],
+      "imageAlt": "Team members collaborating in the workshop",
+      "stats": [
+        {
+          "label": "Years Active",
+          "value": "9+"
+        },
+        {
+          "label": "Awards Won",
+          "value": "8+"
+        },
+        {
+          "label": "Team Members",
+          "value": "30+"
+        },
+        {
+          "label": "Sponsors",
+          "value": "10+"
+        }
+      ]
+    },
+    "frc": {
+      "title": "ABOUT",
+      "highlight": "FRC",
+      "paragraphs": [
+        "FIRST Robotics Competition, or FRC, is an international robotics program for high school students. In simple terms, students work like a real engineering team: every season they receive a new game challenge, design and build a robot for that challenge, and then compete with it at official events.",
+        "FRC is not only about building a robot. Teams also work across software, mechanical design, electronics, strategy, media, sponsorship, and team operations. That means students develop technical skills while also learning how to communicate, take responsibility, solve problems under pressure, and build together as a team.",
+        "The competition itself is exciting because robots score points by completing tasks on the field. But the deeper value of FRC is the experience behind it. Students get a close look at real engineering workflows, mentors guide the process, and the team grows through iteration, collaboration, and ownership."
+      ],
+      "imageAlt": "FIRST Robotics Competition field action"
+    }
+  },
+  "team": {
+    "title": "OUR",
+    "highlight": "TEAM",
+    "description": "The dedicated students and mentors behind ITOBOT 6038, organized by departments.",
+    "socialLabels": {
+      "linkedin": "LinkedIn profile",
+      "email": "Email"
+    },
+    "categories": [
+      {
+        "title": "MENTORS",
+        "members": [
+          {
+            "name": "Metin",
+            "role": "Lead Mentor",
+            "image": "/assets/images/uyeler/metin_men.jpg"
+          },
+          {
+            "name": "Özgür",
+            "role": "Lead Mentor",
+            "image": "/assets/images/uyeler/ozgur_men.jpg"
+          },
+          {
+            "name": "Oğuzcan",
+            "role": "Mentor",
+            "image": "/assets/images/uyeler/oguzcan_men.jpg"
+          },
+          {
+            "name": "Necati",
+            "role": "Mentor",
+            "image": "/assets/images/uyeler/necati_men.jpg"
+          },
+          {
+            "name": "Alican",
+            "role": "Mentor",
+            "image": "/assets/images/uyeler/ali_men.jpg"
+          },
+          {
+            "name": "Furkan",
+            "role": "Mentor",
+            "image": "/assets/images/uyeler/furkan_men.jpg"
+          },
+          {
+            "name": "Saliha",
+            "role": "Mentor",
+            "image": "/assets/images/uyeler/saliha_men.jpg"
+          }
+        ]
+      },
+      {
+        "title": "SOFTWARE",
+        "members": [
+          {
+            "name": "Yahya",
+            "role": "Software Captain / Driver",
+            "image": "/assets/images/uyeler/yahya_yaz.jpg",
+            "linkedin": "https://www.linkedin.com/in/yahya-burak-ulu-3b3833331/",
+            "email": "bggj.burak@gmail.com"
+          },
+          {
+            "name": "Hamza",
+            "role": "Software Developer",
+            "image": "/assets/images/uyeler/hamza.jpg",
+            "linkedin": "",
+            "email": ""
+          },
+          {
+            "name": "Işık",
+            "role": "Software Developer",
+            "image": "/assets/images/uyeler/isik_yaz.jpg",
+            "linkedin": "https://www.linkedin.com/in/i%C5%9F%C4%B1k-d%C3%BCnya-erdin-1a074a374/",
+            "email": "isikdunya5@gmail.com"
+          },
+          {
+            "name": "Kağan",
+            "role": "Software Developer",
+            "image": "/assets/images/uyeler/kagan_yaz.jpg"
+          },
+          {
+            "name": "Alp",
+            "role": "Software Developer",
+            "image": "/assets/images/uyeler/alp_yaz.jpg"
+          },
+          {
+            "name": "Kaan",
+            "role": "Software Developer",
+            "image": "/assets/images/uyeler/kaan_yaz.jpeg"
+          }
+        ]
+      },
+      {
+        "title": "MECHANICAL",
+        "members": [
+          {
+            "name": "Samet",
+            "role": "Team Captain / Driver",
+            "image": "/assets/images/uyeler/samet_mek.jpg"
+          },
+          {
+            "name": "Efe",
+            "role": "Technician / Electronics",
+            "image": "/assets/images/uyeler/efe_mek.jpg"
+          },
+          {
+            "name": "Akın",
+            "role": "Mechanical",
+            "image": "/assets/images/uyeler/akin_mek.jpg"
+          },
+          {
+            "name": "BurakCan",
+            "role": "Mechanical",
+            "image": "/assets/images/uyeler/burak_mek.jpg"
+          },
+          {
+            "name": "Kayra",
+            "role": "Mechanical",
+            "image": "/assets/images/uyeler/kayra_mek.jpg"
+          },
+          {
+            "name": "Mehmet",
+            "role": "Mechanical",
+            "image": "/assets/images/uyeler/memet.jpeg"
+          },
+          {
+            "name": "Bora",
+            "role": "Mechanical",
+            "image": "/assets/images/uyeler/bora_mek.jpg"
+          },
+          {
+            "name": "Bartu",
+            "role": "Mechanical",
+            "image": "/assets/images/uyeler/bartu_mek.jpg"
+          }
+        ]
+      },
+      {
+        "title": "PR & MEDIA",
+        "members": [
+          {
+            "name": "Mina",
+            "role": "PR Captain",
+            "image": "/assets/images/uyeler/mina_pr.jpg",
+            "linkedin": "https://www.linkedin.com/in/mina-tuana-dereg%C3%B6z%C3%BC-a59685324/",
+            "email": "minatuana0606@gmail.com"
+          },
+          {
+            "name": "Ecesu",
+            "role": "PR",
+            "image": "/assets/images/uyeler/ecesu_pr.jpg"
+          },
+          {
+            "name": "Esra",
+            "role": "PR",
+            "image": "/assets/images/uyeler/esra_pr.jpg"
+          },
+          {
+            "name": "Cansu",
+            "role": "PR",
+            "image": "/assets/images/uyeler/cansu.jpeg"
+          },
+          {
+            "name": "Yagmur",
+            "role": "PR",
+            "image": "/assets/images/uyeler/yagmur_pr.jpeg"
+          },
+          {
+            "name": "Emirhan",
+            "role": "PR",
+            "image": "/assets/images/uyeler/emirhan_pr.jpeg"
+          },
+          {
+            "name": "Zilan",
+            "role": "PR",
+            "image": "/assets/images/uyeler/zilan_pr.jpg"
+          },
+          {
+            "name": "Sevde",
+            "role": "PR",
+            "image": "/assets/images/uyeler/sevde_pr.jpg"
+          },
+          {
+            "name": "Zeynep",
+            "role": "PR",
+            "image": "/assets/images/uyeler/zeynep_g_pr.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": {
+    "badge": "Team 6038 Archive",
+    "title": "OUR",
+    "highlight": "GALLERY",
+    "description": "A visual archive of  #6038, from field intensity to workshop nights, awards, and the moments that shaped our culture.",
+    "featuredLabel": "Featured Frame",
+    "featuredTitle": "Competition energy, workshop grit, team memory.",
+    "featuredDescription": "This page brings together the images that best represent how ITOBOT builds, competes, and grows as a team.",
+    "categories": [
+      {
+        "id": "competition",
+        "label": "Competition",
+        "description": "Match-day pressure, robot presence, and fast moments captured around the field."
+      },
+      {
+        "id": "team-life",
+        "label": "Team Life",
+        "description": "The human side of the season: collaboration, travel, and the atmosphere around the crew."
+      },
+      {
+        "id": "awards",
+        "label": "Awards",
+        "description": "Recognition, milestones, and the frames that mark progress across seasons."
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/images/gallery-images/mainfoto-ai.jpg",
+        "alt": "ITOBOT team posing together on competition day",
+        "title": "Full Team Presence",
+        "category": "competition",
+        "size": "wide"
+      },
+      {
+        "src": "/assets/images/gallery-images/game.jpg",
+        "alt": "Robot action during an FRC match",
+        "title": "Game Tempo",
+        "category": "competition",
+        "size": "tall"
+      },
+      {
+        "src": "/assets/images/gallery-images/mach9.jpg",
+        "alt": "Team members and robot near the field",
+        "title": "Field Readiness",
+        "category": "competition",
+        "size": "md"
+      },
+      {
+        "src": "/assets/images/gallery-images/robot.jpg",
+        "alt": "Competition robot displayed up close",
+        "title": "Robot Detail",
+        "category": "competition",
+        "size": "md"
+      },
+      {
+        "src": "/assets/images/gallery-images/robot1.jpg",
+        "alt": "Robot photo from the pit or field side",
+        "title": "Pit View",
+        "category": "competition",
+        "size": "sm"
+      },
+      {
+        "src": "/assets/images/gallery-images/robot2.jpg",
+        "alt": "Robot positioned before or after a match",
+        "title": "Machine Focus",
+        "category": "competition",
+        "size": "sm"
+      },
+      {
+        "src": "/assets/images/gallery-images/robot3.jpg",
+        "alt": "Another close-up frame of the team robot",
+        "title": "Drive Base Angle",
+        "category": "competition",
+        "size": "md"
+      },
+      {
+        "src": "/assets/images/gallery-images/robott.jpg",
+        "alt": "Robot frame captured from a different perspective",
+        "title": "Competition Build",
+        "category": "competition",
+        "size": "lg"
+      },
+      {
+        "src": "/assets/images/gallery-images/vizitors.jpg",
+        "alt": "Visitors and event atmosphere around the team area",
+        "title": "Event Crowd",
+        "category": "competition",
+        "size": "wide"
+      },
+      {
+        "src": "/assets/images/gallery-images/mainfoto.jpg",
+        "alt": "Main team photo from an event or gathering",
+        "title": "Crew Portrait",
+        "category": "team-life",
+        "size": "wide"
+      },
+      {
+        "src": "/assets/images/gallery-images/team1.jpg",
+        "alt": "Team members spending time together",
+        "title": "Together Between Matches",
+        "category": "team-life",
+        "size": "md"
+      },
+      {
+        "src": "/assets/images/gallery-images/team2.jpg",
+        "alt": "Team group frame in a relaxed moment",
+        "title": "Team Rhythm",
+        "category": "team-life",
+        "size": "tall"
+      },
+      {
+        "src": "/assets/images/gallery-images/team3.jpg",
+        "alt": "Team members in a candid competition-day scene",
+        "title": "Candid Crew",
+        "category": "team-life",
+        "size": "sm"
+      },
+      {
+        "src": "/assets/images/gallery-images/teamm.jpg",
+        "alt": "Another group photo featuring the team",
+        "title": "Lineup",
+        "category": "team-life",
+        "size": "lg"
+      },
+      {
+        "src": "/assets/images/gallery-images/fun.jpg",
+        "alt": "Fun team memory captured during the season",
+        "title": "Season Energy",
+        "category": "team-life",
+        "size": "md"
+      },
+      {
+        "src": "/assets/images/gallery-images/fun1.jpg",
+        "alt": "Playful team moment with students",
+        "title": "Off-Field Moment",
+        "category": "team-life",
+        "size": "sm"
+      },
+      {
+        "src": "/assets/images/gallery-images/fun2.jpg",
+        "alt": "Team members sharing a lighter moment",
+        "title": "Crew Chemistry",
+        "category": "team-life",
+        "size": "md"
+      },
+      {
+        "src": "/assets/images/gallery-images/fun9.jpg",
+        "alt": "Another spontaneous team memory",
+        "title": "Travel Frame",
+        "category": "team-life",
+        "size": "sm"
+      },
+      {
+        "src": "/assets/images/gallery-images/award.jpg",
+        "alt": "Award-related moment from the team archive",
+        "title": "Recognition",
+        "category": "awards",
+        "size": "wide"
+      },
+      {
+        "src": "/assets/images/gallery-images/award1.jpg",
+        "alt": "Team receiving or posing with an award",
+        "title": "Stage Moment",
+        "category": "awards",
+        "size": "md"
+      },
+      {
+        "src": "/assets/images/gallery-images/award2.jpg",
+        "alt": "Another award ceremony or celebration frame",
+        "title": "Milestone Frame",
+        "category": "awards",
+        "size": "md"
+      }
+    ]
+  },
+  "products": {
+    "badge": "Team 6038 Products",
+    "title": "OUR",
+    "highlight": "PRODUCTS",
+    "description": "Team 6038 builds tools that help FRC teams scout smarter, move faster, and stay organized during competition.",
+    "items": [
+      {
+        "id": "scouting-platform",
+        "title": "Scouting Platform",
+        "subtitle": "scouting.team6038.com",
+        "description": "Match scouting, team tracking, pit notes, and cleaner event-day coordination for FRC teams.",
+        "href": "https://scouting.team6038.com",
+        "cta": "Visit Platform",
+        "highlights": [
+          "Live scouting flow",
+          "Centralized team data",
+          "Built by Team 6038"
+        ]
+      },
+      {
+        "id": "frc-scouting-pro",
+        "title": "FRC Scouting Pro",
+        "subtitle": "Chrome Extension",
+        "description": "A faster scouting workflow inside the browser for teams that want quicker access to data and a smoother scouting routine.",
+        "href": "https://chromewebstore.google.com/detail/frc-scouting-pro/bbahpbkigemhdgjhlmconmlkjnoflehp",
+        "cta": "Open Chrome Store",
+        "highlights": [
+          "Quick browser access",
+          "Faster data lookup",
+          "Made by Team 6038"
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "id": "scouting-focused",
+        "title": "Scouting Focused",
+        "description": "Built around real event usage instead of generic dashboards."
+      },
+      {
+        "id": "team-ready",
+        "title": "Team Ready",
+        "description": "Designed to help mentors and students work from the same data."
+      },
+      {
+        "id": "browser-friendly",
+        "title": "Browser Friendly",
+        "description": "Quick access tools for scouting workflows without extra friction."
+      }
+    ]
+  },
+  "projects": {
+    "badge": "ITOBOT Archive",
+    "title": "OUR",
+    "highlight": "PROJECTS",
+    "description": "A project archive bringing together team builds, technical process notes, and visual project stories in one place.",
+    "loading": "Loading projects...",
+    "featuredLabel": "Featured Project",
+    "readMore": "View Project",
+    "backToProjects": "Back to projects",
+    "latestLabel": "Project Entry",
+    "detailContentTitle": "Project Story",
+    "galleryLabel": "Gallery",
+    "galleryDescription": "Images added from the admin panel appear here as a simple project slider.",
+    "totalImagesLabel": "Total Images",
+    "currentImageLabel": "Current Frame",
+    "emptyTitle": "No projects published yet",
+    "emptyDescription": "Once a project is created and marked as published  , it will appear here automatically."
+  },
+  "admin": {
+    "loginTitle": "Admin Access",
+    "loginDescription": "Use the hidden login to manage project entries, gallery images, and publication status.",
+    "usernameLabel": "Username",
+    "passwordLabel": "Password",
+    "loginAction": "Log In",
+    "cancelAction": "Cancel",
+    "loginError": "The username or password is incorrect.",
+    "restrictedTitle": "Restricted Area",
+    "restrictedDescription": "This panel is only available after the hidden footer-logo login.",
+    "openLoginAction": "Open Login",
+    "panelBadge": "Projects Control",
+    "panelTitle": "Projects Admin",
+    "panelDescription": "Create, edit, publish, or remove project posts. Changes are stored centrally in Supabase and appear for every visitor.",
+    "newProjectAction": "New Project",
+    "logoutAction": "Log Out",
+    "createProjectTitle": "Create Project",
+    "editProjectTitle": "Edit Project",
+    "saveAction": "Save Project",
+    "updateAction": "Update Project",
+    "resetAction": "Reset Form",
+    "projectListTitle": "Existing Projects",
+    "emptyProjects": "No project records yet.",
+    "editAction": "Edit",
+    "deleteAction": "Delete",
+    "validationError": "Fill in the required title, summary, slug, and cover image fields before saving.",
+    "slugError": "This slug is already in use by another project.",
+    "uploadError": "Image upload failed. Check the Supabase Storage bucket, policies, and env keys, then try again.",
+    "persistenceError": "Project data could not be saved. Check the Supabase table, policies, and env keys.",
+    "supabaseWarning": "Supabase is not configured yet. Central storage and drag-and-drop uploads stay unavailable until the env keys are added.",
+    "coverDropTitle": "Cover image upload",
+    "coverDropDescription": "Drag and drop a single cover image here, or click to choose one from your computer.",
+    "galleryDropTitle": "Gallery upload",
+    "galleryDropDescription": "Drag and drop one or more gallery images here to upload them directly to Supabase Storage.",
+    "statusDraft": "Draft",
+    "statusPublished": "Published",
+    "statusFeatured": "Featured",
+    "form": {
+      "slug": "Slug",
+      "publishedAt": "Publish Date",
+      "titleTr": "Title (TR)",
+      "titleEn": "Title (EN)",
+      "summaryTr": "Summary (TR)",
+      "summaryEn": "Summary (EN)",
+      "contentTr": "Content (TR)",
+      "contentEn": "Content (EN)",
+      "coverImage": "Cover Image",
+      "gallery": "Gallery Images",
+      "tags": "Tags",
+      "featured": "Featured",
+      "published": "Published"
+    }
+  },
+  "contact": {
+    "title": "GET IN",
+    "highlight": "TOUCH",
+    "description": "Have questions about our team, sponsorship opportunities, or how to join? We would love to hear from you.",
+    "details": [
+      {
+        "title": "Our Workshop",
+        "value": "ISTANBUL TICARET ODASI Mesleki ve Teknik Anadolu Lisesi"
+      },
+      {
+        "title": "Email Us",
+        "value": "info@team6038.com and itobot6038@gmail.com"
+      }
+    ],
+    "mapTitle": "Our Location",
+    "mapDescription": "You can view our school and team workspace directly on the map below.",
+    "mapLinkLabel": "Open in Google Maps",
+    "form": {
+      "firstNameLabel": "First Name",
+      "firstNamePlaceholder": "Burak",
+      "lastNameLabel": "Last Name",
+      "lastNamePlaceholder": "Mert",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "john@example.com",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "Sponsorship Inquiry",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Tell us more...",
+      "submit": "Send Message"
+    }
+  },
+  "joinPage": {
+    "badge": "Team 6038 Application",
+    "title": "JOIN",
+    "highlight": "US",
+    "description": "Fill out the application form below to join ITOBOT 6038. If you bring curiosity, effort, and commitment, there is a place for you here.",
+    "iframeTitle": "ITOBOT 6038 Application Form"
+  },
+  "footer": {
+    "description": "Inspiring the next generation of STEM leaders through the excitement of robotics and the values of FIRST.",
+    "quickLinksTitle": "Quick Links",
+    "contactTitle": "Contact",
+    "location": "Istanbul, Turkey",
+    "copyright": "© 2026 FRC Team 6038 ITOBOT. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "brandLogoAlt": "ITOBOT logo"
+  }
+}

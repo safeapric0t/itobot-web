@@ -81,3 +81,19 @@
     @apply font-heading tracking-tight;
   }
 }
+
+@keyframes sponsor-marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(calc(-50% - 1.5rem));
+  }
+}
+
+@layer utilities {
+  .marquee-track {
+    animation: sponsor-marquee 22s linear infinite;
+  }
+}

@@ -1,0 +1,635 @@
+{
+  "common": {
+    "siteName": "ITOBOT 6038",
+    "teamTag": "FRC Takımı",
+    "languageSwitcherLabel": "Dili değiştir",
+    "languages": {
+      "en": "İngilizce",
+      "tr": "Türkçe"
+    }
+  },
+  "navbar": {
+    "links": {
+      "home": "Ana Sayfa",
+      "about": "Hakkımızda",
+      "team": "Takımımız",
+      "gallery": "Galeri",
+      "projects": "Projeler",
+      "products": "Ürünlerimiz",
+      "sponsors": "Sponsorlar",
+      "contact": "İletişim"
+    },
+    "join": "Bize Katıl",
+    "mobileTagline": "FRC Takımı",
+    "brandLogoAlt": "ITOBOT logosu"
+  },
+  "hero": {
+    "badge": "FRC Takımı 6038",
+    "title": {
+      "lineOne": "GELECEĞİ",
+      "lineTwo": "İNŞA EDİYORUZ"
+    },
+    "description": "İTOBOT 6038, teknolojiyi sadece tüketen değil üreten bireyler yetiştirmeyi hedefleyen; yenilikçi, disiplinli ve sınırları zorlayan bir vizyonla hareket eder. Geleceğin mühendislerini, bugünden birlikte inşa ediyoruz.",
+    "learnMore": "Daha Fazla",
+    "watchVideo": "Videoyu İzle",
+    "heroImageAlt": "Aksiyon halindeki ITOBOT robotik takımı"
+  },
+  "sponsors": {
+    "title": "Sponsorlarımız",
+    "description": "Harika iş ortaklarımızın desteği için minnettarız.",
+    "items": [
+      {
+        "name": "Milwaukee",
+        "logo": "/assets/images/sponsors/milwakuee.jpg"
+      },
+      {
+        "name": "CLK Moto Custom",
+        "logo": "/assets/images/sponsors/clkmotocustom.png"
+      },
+      {
+        "name": "İTO",
+        "logo": "/assets/images/sponsors/ito.jpeg"
+      },
+      {
+        "name": "Altay Cıvata",
+        "logo": "/assets/images/sponsors/altaycivata.png"
+      },
+      {
+        "name": "Nural",
+        "logo": "/assets/images/sponsors/nuralpano.png"
+      }
+    ]
+  },
+  "about": {
+    "team": {
+      "title": "ITOBOT",
+      "highlight": "HAKKINDA",
+      "paragraphs": [
+        "2015 yılında Samsung Akademi’nin desteğiyle kurulan İTOBOT, İstanbul Ticaret Odası’nın robotik takımı olarak faaliyet göstermektedir. Kurulduğumuz günden bu yana mühendislik, teknoloji ve inovasyon alanlarında kendini geliştiren bireyler yetiştirmeyi hedefliyor; üretmeyi, araştırmayı ve çözüm odaklı düşünmeyi merkeze alıyoruz. Katıldığımız ulusal ve uluslararası yarışmalar, projeler ve iş birlikleri sayesinde sadece teknik becerilerimizi değil, aynı zamanda ekip ruhumuzu ve liderlik yetkinliklerimizi de geliştiriyoruz. İTOBOT olarak amacımız, geleceğin mühendislerini bugünden yetiştirirken sürdürülebilir, etkili ve ilham veren projelere imza atmaktır."
+      ],
+      "imageAlt": "Atölyede birlikte çalışan takım üyeleri",
+      "stats": [
+        {
+          "label": "Aktif Yıl",
+          "value": "9+"
+        },
+        {
+          "label": "Kazanılan Ödül",
+          "value": "8+"
+        },
+        {
+          "label": "Takım Üyesi",
+          "value": "30+"
+        },
+        {
+          "label": "Sponsor",
+          "value": "10+"
+        }
+      ]
+    },
+    "frc": {
+      "title": "FRC",
+      "highlight": "HAKKINDA",
+      "paragraphs": [
+        "FIRST Robotics Competition, yani kısaca FRC, lise öğrencileri için düzenlenen uluslararası bir robotik organizasyonudur. Basitçe anlatmak gerekirse; öğrenciler gerçek bir mühendislik takımı gibi çalışır, her sezon açıklanan oyuna uygun bir robot tasarlar, üretir ve ardından bu robotla turnuvalarda yarışır.",
+        "FRC sadece bir robot yapma yarışması değildir. Takımlar aynı zamanda yazılım, mekanik, elektronik, strateji, medya, sponsorluk ve takım yönetimi gibi birçok alanda birlikte çalışır. Bu yüzden öğrenciler yalnızca teknik bilgi edinmez; iletişim kurmayı, sorumluluk almayı, baskı altında karar vermeyi ve ekip halinde üretmeyi de öğrenir.",
+        "Yarışma kısmı oldukça heyecanlıdır çünkü robotlar sahada belirli görevleri yerine getirerek puan toplar. Ancak FRC'nin asıl değeri, öğrencilere gerçek hayattaki mühendislik sürecini deneyimletmesidir. Mentorlar rehberlik eder, öğrenciler fikir üretir, sorun çözer ve ortaya tamamen kendi emeğiyle gelişen bir takım kültürü çıkar."
+      ],
+      "imageAlt": "FIRST Robotics Competition saha mücadelesi"
+    }
+  },
+  "team": {
+    "title": "TAKIM",
+    "highlight": "KADROSU",
+    "description": "ITOBOT 6038'i ileri taşıyan özverili öğrenciler ve mentorlar, departmanlara göre düzenlenmiştir.",
+    "socialLabels": {
+      "linkedin": "LinkedIn profili",
+      "email": "E-posta"
+    },
+    "categories": [
+      {
+        "title": "MENTORLAR",
+        "members": [
+          {
+            "name": "Metin",
+            "role": "Lead Mentor",
+            "image": "/assets/images/uyeler/metin_men.jpg"
+          },
+          {
+            "name": "Özgür",
+            "role": "Lead Mentor",
+            "image": "/assets/images/uyeler/ozgur_men.jpg"
+          },
+          {
+            "name": "Oğuzcan",
+            "role": "Mentor",
+            "image": "/assets/images/uyeler/oguzcan_men.jpg"
+          },
+          {
+            "name": "Necati",
+            "role": "Mentor",
+            "image": "/assets/images/uyeler/necati_men.jpg"
+          },
+          {
+            "name": "Alican",
+            "role": "Mentor",
+            "image": "/assets/images/uyeler/ali_men.jpg"
+          },
+          {
+            "name": "Furkan",
+            "role": "Mentor",
+            "image": "/assets/images/uyeler/furkan_men.jpg"
+          },
+          {
+            "name": "Saliha",
+            "role": "Mentor",
+            "image": "/assets/images/uyeler/saliha_men.jpg"
+          }
+        ]
+      },
+      {
+        "title": "YAZILIM",
+        "members": [
+          {
+            "name": "Yahya",
+            "role": "Yazılım Kaptanı / Driver",
+            "image": "/assets/images/uyeler/yahya_yaz.jpg",
+            "linkedin": "https://www.linkedin.com/in/yahya-burak-ulu-3b3833331/",
+            "email": "bggj.burak@gmail.com"
+          },
+          {
+            "name": "Hamza",
+            "role": "Yazılım Geliştirici",
+            "image": "/assets/images/uyeler/hamza.jpg",
+            "linkedin": "",
+            "email": ""
+          },
+          {
+            "name": "Işık",
+            "role": "Yazılım Geliştirici",
+            "image": "/assets/images/uyeler/isik_yaz.jpg",
+            "linkedin": "https://www.linkedin.com/in/i%C5%9F%C4%B1k-d%C3%BCnya-erdin-1a074a374/",
+            "email": "isikdunya5@gmail.com"
+          },
+          {
+            "name": "Kağan",
+            "role": "Yazılım Geliştirici",
+            "image": "/assets/images/uyeler/kagan_yaz.jpg"
+          },
+          {
+            "name": "Alp",
+            "role": "Yazılım Geliştirici",
+            "image": "/assets/images/uyeler/alp_yaz.jpg"
+          },
+          {
+            "name": "Kaan",
+            "role": "Yazılım Geliştirici",
+            "image": "/assets/images/uyeler/kaan_yaz.jpeg"
+          }
+        ]
+      },
+      {
+        "title": "MEKANİK",
+        "members": [
+          {
+            "name": "Samet",
+            "role": "Takım Kaptanı / Driver",
+            "image": "/assets/images/uyeler/samet_mek.jpg"
+          },
+          {
+            "name": "Efe",
+            "role": "Teknisyen/Elektronik",
+            "image": "/assets/images/uyeler/efe_mek.jpg"
+          },
+          {
+            "name": "Akın",
+            "role": "Mekanik",
+            "image": "/assets/images/uyeler/akin_mek.jpg"
+          },
+          {
+            "name": "BurakCan",
+            "role": "Mekanik",
+            "image": "/assets/images/uyeler/burak_mek.jpg"
+          },
+          {
+            "name": "Kayra",
+            "role": "Mekanik",
+            "image": "/assets/images/uyeler/kayra_mek.jpg"
+          },
+          {
+            "name": "Mehmet",
+            "role": "Mekanik",
+            "image": "/assets/images/uyeler/memet.jpeg"
+          },
+          {
+            "name": "Bora",
+            "role": "Mekanik",
+            "image": "/assets/images/uyeler/bora_mek.jpg"
+          },
+          {
+            "name": "Bartu",
+            "role": "Mekanik",
+            "image": "/assets/images/uyeler/bartu_mek.jpg"
+          }
+        ]
+      },
+      {
+        "title": "PR VE MEDYA",
+        "members": [
+          {
+            "name": "Mina",
+            "role": "PR Kaptanı",
+            "image": "/assets/images/uyeler/mina_pr.jpg",
+            "linkedin": "https://www.linkedin.com/in/mina-tuana-dereg%C3%B6z%C3%BC-a59685324/",
+            "email": "minatuana0606@gmail.com"
+          },
+          {
+            "name": "Ecesu",
+            "role": "PR",
+            "image": "/assets/images/uyeler/ecesu_pr.jpg"
+          },
+          {
+            "name": "Esra",
+            "role": "PR",
+            "image": "/assets/images/uyeler/esra_pr.jpg"
+          },
+          {
+            "name": "Cansu",
+            "role": "PR",
+            "image": "/assets/images/uyeler/cansu.jpeg"
+          },
+          {
+            "name": "Yagmur",
+            "role": "PR",
+            "image": "/assets/images/uyeler/yagmur_pr.jpeg"
+          },
+          {
+            "name": "Emirhan",
+            "role": "PR",
+            "image": "/assets/images/uyeler/emirhan_pr.jpeg"
+          },
+          {
+            "name": "Zilan",
+            "role": "PR",
+            "image": "/assets/images/uyeler/zilan_pr.jpg"
+          },
+          {
+            "name": "Sevde",
+            "role": "PR",
+            "image": "/assets/images/uyeler/sevde_pr.jpg"
+          },
+          {
+            "name": "Zeynep",
+            "role": "PR",
+            "image": "/assets/images/uyeler/zeynep_g_pr.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": {
+    "badge": "Team 6038 Arşivi",
+    "title": "FOTOĞRAF",
+    "highlight": "GALERİSİ",
+    "description": " #6038'in saha temposunu, atölye gecelerini, ödül anlarını ve takım kültürünü bir araya getiren görsel arşiv.",
+    "featuredLabel": "Öne Çıkan Kare",
+    "featuredTitle": "Yarışma temposu, atölye emeği, takım hafızası.",
+    "featuredDescription": "Bu sayfa, ITOBOT'un nasıl üretip yarıştığını ve ekip olarak nasıl büyüdüğünü anlatan en güçlü kareleri bir araya getirir.",
+    "categories": [
+      {
+        "id": "competition",
+        "label": "Yarışma",
+        "description": "Saha kenarındaki hız, robot odağı ve maç gününün yoğunluğu."
+      },
+      {
+        "id": "team-life",
+        "label": "Takım Hayatı",
+        "description": "Sezonun insan tarafı: birlikte çalışma, yolculuklar ve ekibin kendi ritmi."
+      },
+      {
+        "id": "awards",
+        "label": "Ödüller",
+        "description": "Takımın gelişimini işaretleyen ödül anları ve unutulmaz kilometre taşları."
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/images/gallery-images/mainfoto-ai.jpg",
+        "alt": "Takımın yarışma gününde birlikte verdiği poz",
+        "title": "Tam Kadro",
+        "category": "competition",
+        "size": "wide"
+      },
+      {
+        "src": "/assets/images/gallery-images/game.jpg",
+        "alt": "FRC maçı sırasında robotun aksiyon anı",
+        "title": "Maç Temposu",
+        "category": "competition",
+        "size": "tall"
+      },
+      {
+        "src": "/assets/images/gallery-images/mach9.jpg",
+        "alt": "Saha yakınında takım üyeleri ve robot",
+        "title": "Saha Hazırlığı",
+        "category": "competition",
+        "size": "md"
+      },
+      {
+        "src": "/assets/images/gallery-images/robot.jpg",
+        "alt": "Yarışma robotunun yakın plan görüntüsü",
+        "title": "Robot Detayı",
+        "category": "competition",
+        "size": "md"
+      },
+      {
+        "src": "/assets/images/gallery-images/robot1.jpg",
+        "alt": "Pit alanından veya saha kenarından robot karesi",
+        "title": "Pit Görünümü",
+        "category": "competition",
+        "size": "sm"
+      },
+      {
+        "src": "/assets/images/gallery-images/robot2.jpg",
+        "alt": "Maç öncesi ya da sonrası konumlanan robot",
+        "title": "Makine Odağı",
+        "category": "competition",
+        "size": "sm"
+      },
+      {
+        "src": "/assets/images/gallery-images/robot3.jpg",
+        "alt": "Takım robotunun farklı açıdan yakın çekimi",
+        "title": "Şasi Açısı",
+        "category": "competition",
+        "size": "md"
+      },
+      {
+        "src": "/assets/images/gallery-images/robott.jpg",
+        "alt": "Robotun farklı perspektiften çekilmiş görüntüsü",
+        "title": "Yarışma Kurulumu",
+        "category": "competition",
+        "size": "lg"
+      },
+      {
+        "src": "/assets/images/gallery-images/vizitors.jpg",
+        "alt": "Takım alanı çevresindeki ziyaretçiler ve etkinlik atmosferi",
+        "title": "Etkinlik Kalabalığı",
+        "category": "competition",
+        "size": "wide"
+      },
+      {
+        "src": "/assets/images/gallery-images/mainfoto.jpg",
+        "alt": "Etkinlikten veya buluşmadan ana takım fotoğrafı",
+        "title": "Takım Portresi",
+        "category": "team-life",
+        "size": "wide"
+      },
+      {
+        "src": "/assets/images/gallery-images/team1.jpg",
+        "alt": "Birlikte vakit geçiren takım üyeleri",
+        "title": "Maç Arasında",
+        "category": "team-life",
+        "size": "md"
+      },
+      {
+        "src": "/assets/images/gallery-images/team2.jpg",
+        "alt": "Daha rahat bir anda çekilmiş grup karesi",
+        "title": "Takım Ritmi",
+        "category": "team-life",
+        "size": "tall"
+      },
+      {
+        "src": "/assets/images/gallery-images/team3.jpg",
+        "alt": "Yarışma gününden doğal bir takım karesi",
+        "title": "Doğal An",
+        "category": "team-life",
+        "size": "sm"
+      },
+      {
+        "src": "/assets/images/gallery-images/teamm.jpg",
+        "alt": "Takımı gösteren başka bir grup fotoğrafı",
+        "title": "Kadro",
+        "category": "team-life",
+        "size": "lg"
+      },
+      {
+        "src": "/assets/images/gallery-images/fun.jpg",
+        "alt": "Sezondan eğlenceli bir takım anısı",
+        "title": "Sezon Enerjisi",
+        "category": "team-life",
+        "size": "md"
+      },
+      {
+        "src": "/assets/images/gallery-images/fun1.jpg",
+        "alt": "Öğrencilerle daha eğlenceli bir takım anı",
+        "title": "Saha Dışı An",
+        "category": "team-life",
+        "size": "sm"
+      },
+      {
+        "src": "/assets/images/gallery-images/fun2.jpg",
+        "alt": "Takım üyelerinin birlikte keyifli bir anı",
+        "title": "Ekip Uyumu",
+        "category": "team-life",
+        "size": "md"
+      },
+      {
+        "src": "/assets/images/gallery-images/fun9.jpg",
+        "alt": "Spontane yakalanmış başka bir takım hatırası",
+        "title": "Yolculuk Karesi",
+        "category": "team-life",
+        "size": "sm"
+      },
+      {
+        "src": "/assets/images/gallery-images/award.jpg",
+        "alt": "Takım arşivinden ödül anına ait kare",
+        "title": "Takdir Anı",
+        "category": "awards",
+        "size": "wide"
+      },
+      {
+        "src": "/assets/images/gallery-images/award1.jpg",
+        "alt": "Takımın ödül aldığı veya ödülle poz verdiği an",
+        "title": "Sahne Anı",
+        "category": "awards",
+        "size": "md"
+      },
+      {
+        "src": "/assets/images/gallery-images/award2.jpg",
+        "alt": "Başka bir ödül töreni veya kutlama karesi",
+        "title": "Kilometre Taşı",
+        "category": "awards",
+        "size": "md"
+      }
+    ]
+  },
+  "products": {
+    "badge": "Team 6038 Ürünleri",
+    "title": "GELİŞTİRDİĞİMİZ",
+    "highlight": "ÜRÜNLER",
+    "description": "Team 6038, FRC takımlarının daha akıllı scout yapmasına, daha hızlı hareket etmesine ve yarışma sırasında düzenli kalmasına yardımcı olan araçlar geliştirir.",
+    "items": [
+      {
+        "id": "scouting-platform",
+        "title": "Scouting Platformu",
+        "subtitle": "scouting.team6038.com",
+        "description": "FRC takımları için maç scout'u, takım takibi, pit notları ve yarışma günü koordinasyonunu daha düzenli hale getiren bir platform.",
+        "href": "https://scouting.team6038.com",
+        "cta": "Platformu Aç",
+        "highlights": [
+          "Canlı scout akışı",
+          "Merkezi takım verisi",
+          "Team 6038 tarafından geliştirildi"
+        ]
+      },
+      {
+        "id": "frc-scouting-pro",
+        "title": "FRC Scouting Pro",
+        "subtitle": "Chrome Eklentisi",
+        "description": "Verilere daha hızlı ulaşmak ve daha akıcı bir scout süreci yürütmek isteyen takımlar için tarayıcı içinde çalışan pratik bir iş akışı aracı.",
+        "href": "https://chromewebstore.google.com/detail/frc-scouting-pro/bbahpbkigemhdgjhlmconmlkjnoflehp",
+        "cta": "Chrome Mağazasında Aç",
+        "highlights": [
+          "Tarayıcıdan hızlı erişim",
+          "Daha hızlı veri arama",
+          "Team 6038 tarafından üretildi"
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "id": "scouting-focused",
+        "title": "Scout Odaklı",
+        "description": "Genel paneller yerine gerçek yarışma kullanım senaryoları etrafında geliştirildi."
+      },
+      {
+        "id": "team-ready",
+        "title": "Takım Hazır",
+        "description": "Mentorların ve öğrencilerin aynı veri üzerinde birlikte çalışabilmesi için tasarlandı."
+      },
+      {
+        "id": "browser-friendly",
+        "title": "Tarayıcı Dostu",
+        "description": "Scout iş akışına ekstra yük bindirmeden hızlı erişim sağlayan araçlar sunar."
+      }
+    ]
+  },
+  "projects": {
+    "badge": "ITOBOT Arsivi",
+    "title": "TAKIM",
+    "highlight": "PROJELERI",
+    "description": "Takim projelerini, teknik surec notlarini ve gorsel proje hikayelerini tek yerde toplayan proje arsivi.",
+    "loading": "Projeler yukleniyor...",
+    "featuredLabel": "One Cikan Proje",
+    "readMore": "Projeyi Incele",
+    "backToProjects": "Projelere Don",
+    "latestLabel": "Proje Kaydi",
+    "detailContentTitle": "Proje Hikayesi",
+    "galleryLabel": "Galeri",
+    "galleryDescription": "Admin panelinden eklenen gorseller burada basit bir proje slideri olarak gorunur.",
+    "totalImagesLabel": "Toplam Gorsel",
+    "currentImageLabel": "Aktif Kare",
+    "emptyTitle": "Henuz yayinlanmis proje yok",
+    "emptyDescription": "Bir proje oluşturulup yayınlandığında o burada otomatik olarak gorunur."
+  },
+  "admin": {
+    "loginTitle": "Admin Girisi",
+    "loginDescription": "Proje kayitlarini, galeri gorsellerini ve yayin durumlarini yonetmek icin gizli girisi kullan.",
+    "usernameLabel": "Kullanici Adi",
+    "passwordLabel": "Sifre",
+    "loginAction": "Giris Yap",
+    "cancelAction": "Iptal",
+    "loginError": "Kullanici adi veya sifre hatali.",
+    "restrictedTitle": "Kisitli Alan",
+    "restrictedDescription": "Bu panel yalnizca footer logosundaki gizli giris sonrasinda acilir.",
+    "openLoginAction": "Girisi Ac",
+    "panelBadge": "Projeler Kontrol",
+    "panelTitle": "Projeler Admin Paneli",
+    "panelDescription": "Proje icerikleri olustur, duzenle, yayina al veya kaldir. Degisiklikler Supabase uzerinde merkezi olarak saklanir ve herkes icin gorunur.",
+    "newProjectAction": "Yeni Proje",
+    "logoutAction": "Cikis Yap",
+    "createProjectTitle": "Proje Olustur",
+    "editProjectTitle": "Projeyi Duzenle",
+    "saveAction": "Projeyi Kaydet",
+    "updateAction": "Projeyi Guncelle",
+    "resetAction": "Formu Sifirla",
+    "projectListTitle": "Mevcut Projeler",
+    "emptyProjects": "Henuz proje kaydi yok.",
+    "editAction": "Duzenle",
+    "deleteAction": "Sil",
+    "validationError": "Kaydetmeden once gerekli baslik, ozet, slug ve kapak gorseli alanlarini doldur.",
+    "slugError": "Bu slug baska bir projede zaten kullaniliyor.",
+    "uploadError": "Gorsel yukleme basarisiz oldu. Supabase Storage bucket, policy ve env anahtarlarini kontrol edip tekrar dene.",
+    "persistenceError": "Proje verisi kaydedilemedi. Supabase tablo, policy ve env anahtarlarini kontrol et.",
+    "supabaseWarning": "Supabase henuz ayarli degil. Merkezi saklama ve surukle-birak yukleme env anahtarlari eklenene kadar kullanilamaz.",
+    "coverDropTitle": "Kapak gorseli yukleme",
+    "coverDropDescription": "Tek bir kapak gorselini buraya surukleyip birak veya bilgisayarindan sec.",
+    "galleryDropTitle": "Galeri yukleme",
+    "galleryDropDescription": "Bir veya daha fazla galeri gorselini surukleyip birakarak dogrudan Supabase Storage'a yukle.",
+    "statusDraft": "Taslak",
+    "statusPublished": "Yayinda",
+    "statusFeatured": "One Cikan",
+    "form": {
+      "slug": "Slug",
+      "publishedAt": "Yayin Tarihi",
+      "titleTr": "Baslik (TR)",
+      "titleEn": "Baslik (EN)",
+      "summaryTr": "Ozet (TR)",
+      "summaryEn": "Ozet (EN)",
+      "contentTr": "Icerik (TR)",
+      "contentEn": "Icerik (EN)",
+      "coverImage": "Kapak Gorseli",
+      "gallery": "Galeri Gorselleri",
+      "tags": "Etiketler",
+      "featured": "One Cikan",
+      "published": "Yayinda"
+    }
+  },
+  "contact": {
+    "title": "BİZE",
+    "highlight": "ULAŞIN",
+    "description": "Takımımız, sponsorluk fırsatları veya bize nasıl katılabileceğiniz hakkında sorularınız mı var? Sizden haber almaktan memnuniyet duyarız.",
+    "details": [
+      {
+        "title": "Atölyemiz",
+        "value": "ISTANBUL TICARET ODASI Mesleki ve Teknik Anadolu Lisesi"
+      },
+      {
+        "title": "E-posta",
+        "value": "info@team6038.com ve itobot6038@gmail.com"
+      }
+    ],
+    "mapTitle": "Konumumuz",
+    "mapDescription": "Okulumuzu ve takım çalışma alanımızı harita üzerinden görebilirsiniz.",
+    "mapLinkLabel": "Google Maps'te aç",
+    "form": {
+      "firstNameLabel": "Ad",
+      "firstNamePlaceholder": "Burak",
+      "lastNameLabel": "Soyad",
+      "lastNamePlaceholder": "Mert",
+      "emailLabel": "E-posta Adresi",
+      "emailPlaceholder": "ada@example.com",
+      "subjectLabel": "Konu",
+      "subjectPlaceholder": "Sponsorluk Talebi",
+      "messageLabel": "Mesaj",
+      "messagePlaceholder": "Bize biraz daha bilgi verin...",
+      "submit": "Mesaj Gönder"
+    }
+  },
+  "joinPage": {
+    "badge": "Team 6038 Başvuru",
+    "title": "TAKIMA",
+    "highlight": "KATILIN",
+    "description": "ITOBOT 6038'e katılmak için aşağıdaki başvuru formunu doldur. Tutkun, emeğin ve merakın varsa aramıza bekliyoruz.",
+    "iframeTitle": "ITOBOT 6038 Başvuru Formu"
+  },
+  "footer": {
+    "description": "Robotik heyecanı ve FIRST değerleriyle STEM dünyasının yeni nesil liderlerine ilham veriyoruz.",
+    "quickLinksTitle": "Hızlı Bağlantılar",
+    "contactTitle": "İletişim",
+    "location": "İstanbul, Türkiye",
+    "copyright": "© 2026 FRC Team 6038 ITOBOT. Tüm hakları saklıdır.",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Hizmet Şartları",
+    "brandLogoAlt": "ITOBOT logosu"
+  }
+}

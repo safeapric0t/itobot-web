@@ -1,8 +1,12 @@
-import { motion } from "motion/react";
-import { Button } from "@/components/ui/Button";
 import { ArrowRight, Play } from "lucide-react";
+import { motion } from "motion/react";
+
+import { Button } from "@/components/ui/Button";
+import { useTranslations } from "@/i18n/I18nProvider";
 
 export function Hero() {
+  const { t } = useTranslations();
+
   const handleLearnMore = () => {
     document.getElementById("about-section")?.scrollIntoView({
       behavior: "smooth",
@@ -33,28 +37,30 @@ export function Hero() {
               className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/10 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.22em] text-primary sm:text-xs"
             >
               <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
               </span>
-              FRC Team 6038
+              {t("hero.badge")}
             </motion.div>
+
             <h1 className="mb-6 font-heading text-4xl font-bold leading-none sm:text-5xl md:text-7xl lg:text-8xl">
-              ENGINEERING <br />
-              <span className="text-primary">THE FUTURE</span>
+              {t("hero.title.lineOne")} <br />
+              <span className="text-primary">{t("hero.title.lineTwo")}</span>
             </h1>
+
             <p className="mx-auto mb-8 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg lg:mx-0">
-              We are ITOBOT, a FIRST Robotics Competition team dedicated to
-              inspiring the next generation of engineers, scientists, and
-              leaders through hands-on robotics.
+              {t("hero.description")}
             </p>
+
             <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:justify-center lg:justify-start">
               <Button
                 size="lg"
                 className="h-11 w-full gap-2 bg-primary text-primary-foreground hover:bg-primary/90 sm:w-auto"
                 onClick={handleLearnMore}
               >
-                Learn More <ArrowRight className="w-4 h-4" />
+                {t("hero.learnMore")} <ArrowRight className="h-4 w-4" />
               </Button>
+
               <Button
                 size="lg"
                 variant="outline"
@@ -63,11 +69,11 @@ export function Hero() {
                   window.open(
                     "https://drive.google.com/file/d/10JCDNkPpgIrHBAMOAN-uOk3pulR_YDNN/view?usp=sharing",
                     "_blank",
-                    "noopener,noreferrer"
+                    "noopener,noreferrer",
                   )
                 }
               >
-                <Play className="w-4 h-4 fill-current" /> Watch Video
+                <Play className="h-4 w-4 fill-current" /> {t("hero.watchVideo")}
               </Button>
             </div>
           </motion.div>
@@ -80,10 +86,9 @@ export function Hero() {
           >
             <div className="relative z-10 overflow-hidden rounded-2xl border border-primary/20 shadow-2xl shadow-primary/10">
               <img
-                src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=1200"
-                alt="Robot"
+                src="/assets/images/gallery-images/mainfoto.jpg"
+                alt={t("hero.heroImageAlt")}
                 className="h-auto w-full"
-                referrerPolicy="no-referrer"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
             </div>
@@ -93,7 +98,6 @@ export function Hero() {
           </motion.div>
         </div>
       </div>
-
     </section>
   );
 }
