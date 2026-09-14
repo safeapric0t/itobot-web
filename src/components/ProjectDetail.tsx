@@ -78,7 +78,7 @@ export function ProjectDetail() {
         </div>
 
         <div className="mb-8 max-w-4xl">
-          <h1 className="mb-5 font-heading text-4xl font-bold leading-tight sm:text-5xl md:text-6xl">
+          <h1 className="mb-5 font-hero text-2xl font-bold italic leading-tight sm:text-3xl md:text-4xl lg:text-5xl">
             {getLocalizedProjectText(locale, project.title)}
           </h1>
           <p className="text-base leading-relaxed text-muted-foreground sm:text-lg md:text-xl">

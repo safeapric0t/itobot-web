@@ -25,8 +25,9 @@ import { AdminLoginModal } from "./components/AdminLoginModal";
 import { ProjectDetail } from "./components/ProjectDetail";
 import { Projects } from "./components/Projects";
 import { ProjectsAdmin } from "./components/ProjectsAdmin";
-import { Products } from "./components/Products";
+
 import { Sponsors } from "./components/Sponsors";
+import { TasarGelistir } from "./components/TasarGelistir";
 import { ProjectsProvider } from "./lib/projects";
 
 function HomePage() {
@@ -86,11 +87,12 @@ function LocalizedAppFrame({ locale }: { locale: Locale }) {
               <Routes>
                 <Route index element={<HomePage />} />
                 <Route path="about" element={<About />} />
+                <Route path="tasarla-gelistir" element={<TasarGelistir />} />
                 <Route path="team" element={<Navigate replace to={`/${locale}`} />} />
                 <Route path="gallery" element={<Gallery />} />
                 <Route path="projects" element={<Projects />} />
                 <Route path="projects/:slug" element={<ProjectDetail />} />
-                <Route path="products" element={<Products />} />
+
                 <Route path="sponsors" element={<Sponsors />} />
                 <Route path="contact" element={<Contact />} />
                 <Route path="join-us" element={<JoinUs />} />

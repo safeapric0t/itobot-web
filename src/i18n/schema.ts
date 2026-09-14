@@ -12,10 +12,10 @@ export interface NavbarMessages {
   links: {
     home: string;
     about: string;
+    tasarGelistir: string;
     team: string;
     gallery: string;
     projects: string;
-    products: string;
     sponsors: string;
     contact: string;
   };
@@ -63,6 +63,41 @@ export interface AboutSectionMessages {
 export interface AboutMessages {
   team: AboutSectionMessages;
   frc: AboutSectionMessages;
+}
+
+export interface TasarGelistirTimelineItem {
+  title: string;
+  summary: string;
+  achievements: string[];
+}
+
+export interface TasarGelistirGalleryImage {
+  src: string;
+  alt: string;
+}
+
+export interface TasarGelistirMessages {
+  badge: string;
+  title: string;
+  highlight: string;
+  description: string;
+  introTitle: string;
+  introHighlight: string;
+  introParagraphs: string[];
+  aboutTitle: string;
+  aboutHighlight: string;
+  aboutLead: string;
+  galleryBadge: string;
+  galleryTitle: string;
+  galleryHighlight: string;
+  galleryDescription: string;
+  galleryEmptyTitle: string;
+  galleryEmptyDescription: string;
+  galleryImages: TasarGelistirGalleryImage[];
+  timelineTitle: string;
+  timelineHighlight: string;
+  timelineDescription: string;
+  timeline: TasarGelistirTimelineItem[];
 }
 
 export interface TeamMember {
@@ -113,31 +148,6 @@ export interface GalleryMessages {
   featuredDescription: string;
   categories: GalleryCategory[];
   images: GalleryImage[];
-}
-
-export interface ProductItem {
-  id: string;
-  title: string;
-  subtitle: string;
-  description: string;
-  href: string;
-  cta: string;
-  highlights: string[];
-}
-
-export interface ProductBenefit {
-  id: string;
-  title: string;
-  description: string;
-}
-
-export interface ProductsMessages {
-  badge: string;
-  title: string;
-  highlight: string;
-  description: string;
-  items: ProductItem[];
-  benefits: ProductBenefit[];
 }
 
 export interface ProjectsMessages {
@@ -270,10 +280,10 @@ export interface TranslationSchema {
   hero: HeroMessages;
   sponsors: SponsorsMessages;
   about: AboutMessages;
+  tasarGelistir: TasarGelistirMessages;
   team: TeamMessages;
   gallery: GalleryMessages;
   projects: ProjectsMessages;
-  products: ProductsMessages;
   admin: AdminMessages;
   contact: ContactMessages;
   joinPage: JoinPageMessages;

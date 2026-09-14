@@ -16,12 +16,6 @@ export function Hero() {
 
   return (
     <section className="relative flex min-h-screen items-center justify-center overflow-hidden pt-24 md:pt-20">
-      <div className="absolute inset-0 z-0">
-        <div className="absolute top-1/4 -left-24 h-72 w-72 rounded-full bg-primary/10 blur-[100px] md:-left-20 md:h-96 md:w-96 md:blur-[120px]" />
-        <div className="absolute bottom-1/4 -right-24 h-72 w-72 rounded-full bg-primary/5 blur-[100px] md:-right-20 md:h-96 md:w-96 md:blur-[120px]" />
-        <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10" />
-      </div>
-
       <div className="container relative z-10 mx-auto px-4">
         <div className="grid items-center gap-12 lg:grid-cols-2">
           <motion.div
@@ -30,25 +24,12 @@ export function Hero() {
             transition={{ duration: 0.8 }}
             className="text-center lg:text-left"
           >
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.2 }}
-              className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/10 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.22em] text-primary sm:text-xs"
-            >
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
-              </span>
-              {t("hero.badge")}
-            </motion.div>
-
-            <h1 className="mb-6 font-heading text-4xl font-bold leading-none sm:text-5xl md:text-7xl lg:text-8xl">
+<h1 className="mb-6 font-hero text-3xl font-bold italic leading-tight sm:text-4xl md:text-5xl lg:text-6xl">
               {t("hero.title.lineOne")} <br />
               <span className="text-primary">{t("hero.title.lineTwo")}</span>
             </h1>
 
-            <p className="mx-auto mb-8 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg lg:mx-0">
+            <p className="mx-auto mb-8 max-w-xl whitespace-pre-line text-base leading-relaxed text-muted-foreground sm:text-lg lg:mx-0">
               {t("hero.description")}
             </p>
 
@@ -90,11 +71,7 @@ export function Hero() {
                 alt={t("hero.heroImageAlt")}
                 className="h-auto w-full"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
             </div>
-
-            <div className="absolute -top-3 -right-3 h-14 w-14 border-r-2 border-t-2 border-primary/40 sm:-top-4 sm:-right-4 sm:h-20 sm:w-20 md:-top-6 md:-right-6 md:h-24 md:w-24" />
-            <div className="absolute -bottom-3 -left-3 h-14 w-14 border-b-2 border-l-2 border-primary/40 sm:-bottom-4 sm:-left-4 sm:h-20 sm:w-20 md:-bottom-6 md:-left-6 md:h-24 md:w-24" />
           </motion.div>
         </div>
       </div>

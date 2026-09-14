@@ -23,7 +23,7 @@ export function About() {
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
-              <h2 className="mb-8 text-4xl font-heading font-bold md:text-5xl">
+              <h2 className="mb-8 font-hero text-2xl font-bold italic leading-tight sm:text-3xl md:text-4xl lg:text-5xl">
                 {teamSection.title}{" "}
                 <span className="text-primary">{teamSection.highlight}</span>
               </h2>
@@ -75,7 +75,6 @@ export function About() {
                   className="h-full w-full object-cover"
                 />
               </div>
-              <div className="absolute -bottom-8 -right-8 -z-10 h-64 w-64 rounded-full bg-primary/10 blur-[80px]" />
             </motion.div>
           </div>
         </div>
@@ -93,10 +92,9 @@ export function About() {
             >
               <div className="aspect-[16/9] overflow-hidden rounded-2xl border border-primary/20">
                 <img
-                  src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&q=80&w=1200"
+                  src="/assets/images/gallery-images/robot.jpg"
                   alt={frcSection.imageAlt}
                   className="h-full w-full object-cover"
-                  referrerPolicy="no-referrer"
                 />
               </div>
             </motion.div>
@@ -108,7 +106,7 @@ export function About() {
               transition={{ duration: 0.6 }}
               className="order-1 lg:order-2"
             >
-              <h2 className="mb-8 text-4xl font-heading font-bold md:text-5xl">
+              <h2 className="mb-8 font-hero text-2xl font-bold italic leading-tight sm:text-3xl md:text-4xl lg:text-5xl">
                 {frcSection.title}{" "}
                 <span className="text-primary">{frcSection.highlight}</span>
               </h2>

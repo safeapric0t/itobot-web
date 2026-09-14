@@ -20,7 +20,7 @@ export function Sponsors() {
   return (
     <section className="overflow-hidden bg-background py-20">
       <div className="container mx-auto mb-12 px-4 text-center">
-        <h2 className="mb-2 text-3xl font-heading font-bold uppercase tracking-widest">
+        <h2 className="mb-2 font-hero text-2xl font-bold italic uppercase tracking-widest">
           {messages.sponsors.title}
         </h2>
         <p className="text-muted-foreground">{messages.sponsors.description}</p>

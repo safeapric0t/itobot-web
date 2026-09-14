@@ -12,10 +12,10 @@
     "links": {
       "home": "Home",
       "about": "About Us",
+      "tasarGelistir": "Design & Develop",
       "team": "Our Team",
       "gallery": "Gallery",
       "projects": "Projects",
-      "products": "Our Products",
       "sponsors": "Sponsors",
       "contact": "Contact"
     },
@@ -26,10 +26,10 @@
   "hero": {
     "badge": "FRC Team 6038",
     "title": {
-      "lineOne": "ENGINEERING",
-      "lineTwo": "THE FUTURE"
+      "lineOne": "An idea, ",
+      "lineTwo": "becomes reality in the right hands."
     },
-    "description": "ITOBOT 6038 moves forward with an innovative, disciplined, and boundary-pushing vision, aiming to raise individuals who do not only consume technology but also create it. Together, we are building the engineers of the future starting today.",
+    "description": "ITOBOT 6038 is a FIRST Robotics Competition (FRC) team operating within the Istanbul Chamber of Commerce Vocational and Technical Anatolian High School, focused on engineering and technology. Beyond building robotics projects, we cultivate a team culture that encourages young people to create, solve problems, and learn together.\n\nBringing together engineering, software, design, and communication, we develop new ideas every season and turn them into real, working systems. We don't just follow technology — we design, build, and produce it.",
     "learnMore": "Learn More",
     "watchVideo": "Watch Video",
     "heroImageAlt": "ITOBOT robotics team in action"
@@ -65,8 +65,11 @@
       "title": "ABOUT",
       "highlight": "ITOBOT",
       "paragraphs": [
-        "Founded in 2015 with the support of Samsung Academy, ITOBOT operates as the robotics team of the Istanbul Chamber of Commerce. Since the day we were founded, we have aimed to develop individuals who continuously improve themselves in engineering, technology, and innovation, placing production, research, and solution-oriented thinking at the center of everything we do.",
-        "Through the national and international competitions, projects, and collaborations we take part in, we strengthen not only our technical skills but also our team spirit and leadership abilities. As ITOBOT, our goal is to help train the engineers of the future starting today while creating sustainable, impactful, and inspiring projects."      ],
+        "A team doesn't just build a robot; it builds knowledge, experience, and the future. Founded in 2015 with the support of Samsung Academy, ITOBOT 6038 is a FIRST Robotics Competition (FRC) team operating as the robotics team of the Istanbul Chamber of Commerce.",
+        "Since the day we were founded, we have put engineering, technology, and innovation at the core of what we do, aiming to raise young people who create, research, question, and develop solutions. The robots we build each season, the projects we run, and the work we bring to life improve not only our technical knowledge but also our teamwork, communication, leadership, and problem-solving skills.",
+        "We use the experience we gain in national and international competitions not only for our own growth but also to bring robotics and STEM culture to a wider community.",
+        "As ITOBOT 6038, our goal is to go beyond learning today's technology and raise curious individuals who can produce solutions to tomorrow's problems starting today and have the courage to create."
+      ],
       "imageAlt": "Team members collaborating in the workshop",
       "stats": [
         {
@@ -91,12 +94,60 @@
       "title": "ABOUT",
       "highlight": "FRC",
       "paragraphs": [
-        "FIRST Robotics Competition, or FRC, is an international robotics program for high school students. In simple terms, students work like a real engineering team: every season they receive a new game challenge, design and build a robot for that challenge, and then compete with it at official events.",
-        "FRC is not only about building a robot. Teams also work across software, mechanical design, electronics, strategy, media, sponsorship, and team operations. That means students develop technical skills while also learning how to communicate, take responsibility, solve problems under pressure, and build together as a team.",
-        "The competition itself is exciting because robots score points by completing tasks on the field. But the deeper value of FRC is the experience behind it. Students get a close look at real engineering workflows, mentors guide the process, and the team grows through iteration, collaboration, and ownership."
+        "Beyond the robot, a real engineering experience.",
+        "FIRST Robotics Competition (FRC) is an international robotics and innovation organization that brings high school students face to face with real-world engineering processes.",
+        "Every season, a new game is announced, and teams manage the design, engineering, software, and manufacturing processes required for that game within a limited time to build their own robots. Teams then take their robots to national and international events and compete with other teams.",
+        "But FRC is not only about building a robot. Alongside technical fields such as mechanical, software, and electronics, strategy, communication, media, sponsorship, organization, and team management are also essential parts of the process. Through this experience, students don't just gain technical skills; they also experience working together, taking responsibility, solving problems, and making quick decisions.",
+        "One of FRC's greatest strengths is that students are at the center of the process. Mentors guide, and students build. Every idea, every mistake, and every solution becomes part of the team's experience.",
+        "In the end, what comes out is not just a competition robot, but a team growing with a culture of engineering, teamwork, and continuous improvement."
       ],
       "imageAlt": "FIRST Robotics Competition field action"
     }
+  },
+  "tasarGelistir": {
+    "badge": "MEB Robotics Competition",
+    "title": "DESIGN &",
+    "highlight": "DEVELOP",
+    "description": "The Tasarla Geliştir (Design & Develop) Robotics Competition, organized by the Turkish Ministry of National Education (MEB), is a national platform where students combine design, software, electronics, and manufacturing skills into a single robot. As ITOBOT 6038, we take part in this field with the same passion and share our journey from idea to product on this page.",
+    "introTitle": "ABOUT THE",
+    "introHighlight": "COMPETITION",
+    "introParagraphs": [
+      "Tasarla Geliştir is a national robotics competition organized under MEB where students turn their technical skills into a real product. Teams design and develop robots for the assigned tasks and present their robots to the jury and visitors.",
+      "The competition measures more than design: communication, presentation, and teamwork also count. For us, it is not just a competition; it is a field where we experience the entire engineering process from start to finish."
+    ],
+    "aboutTitle": "WHO",
+    "aboutHighlight": "WE ARE",
+    "aboutLead": "We brought the experience we gained on the FRC field to the Tasarla Geliştir stage. Same team, same approach to building:",
+    "galleryBadge": "Tasarla Geliştir Archive",
+    "galleryTitle": "PHOTO",
+    "galleryHighlight": "GALLERY",
+    "galleryDescription": "Frames from the Tasarla Geliştir field: workshop, arena and team. This archive grows as photos are added.",
+    "galleryEmptyTitle": "Photos coming soon",
+    "galleryEmptyDescription": "Tasarla Geliştir photos will be added here. Just drop them into public/assets/images/tasarla-gelistir/ and add them to the list below.",
+    "galleryImages": [],
+    "timelineTitle": "COMPETITION",
+    "timelineHighlight": "JOURNEY",
+    "timelineDescription": "Two participations, two strong performances. The results we achieved on and off the field:",
+    "timeline": [
+      {
+        "title": "Competition 1",
+        "summary": "In our first participation, we left a strong impression with both our robot and our presentations.",
+        "achievements": [
+          "3rd Place Overall",
+          "Communication Award",
+          "Design 2nd Place Award"
+        ]
+      },
+      {
+        "title": "Competition 2",
+        "summary": "In our second participation, we topped the qualification standings and held our ground in the elimination rounds.",
+        "achievements": [
+          "Qualifications 1st Place",
+          "Eliminations 3rd Place",
+          "Design Award"
+        ]
+      }
+    ]
   },
   "team": {
     "title": "OUR",
@@ -459,57 +510,6 @@
         "title": "Milestone Frame",
         "category": "awards",
         "size": "md"
-      }
-    ]
-  },
-  "products": {
-    "badge": "Team 6038 Products",
-    "title": "OUR",
-    "highlight": "PRODUCTS",
-    "description": "Team 6038 builds tools that help FRC teams scout smarter, move faster, and stay organized during competition.",
-    "items": [
-      {
-        "id": "scouting-platform",
-        "title": "Scouting Platform",
-        "subtitle": "scouting.team6038.com",
-        "description": "Match scouting, team tracking, pit notes, and cleaner event-day coordination for FRC teams.",
-        "href": "https://scouting.team6038.com",
-        "cta": "Visit Platform",
-        "highlights": [
-          "Live scouting flow",
-          "Centralized team data",
-          "Built by Team 6038"
-        ]
-      },
-      {
-        "id": "frc-scouting-pro",
-        "title": "FRC Scouting Pro",
-        "subtitle": "Chrome Extension",
-        "description": "A faster scouting workflow inside the browser for teams that want quicker access to data and a smoother scouting routine.",
-        "href": "https://chromewebstore.google.com/detail/frc-scouting-pro/bbahpbkigemhdgjhlmconmlkjnoflehp",
-        "cta": "Open Chrome Store",
-        "highlights": [
-          "Quick browser access",
-          "Faster data lookup",
-          "Made by Team 6038"
-        ]
-      }
-    ],
-    "benefits": [
-      {
-        "id": "scouting-focused",
-        "title": "Scouting Focused",
-        "description": "Built around real event usage instead of generic dashboards."
-      },
-      {
-        "id": "team-ready",
-        "title": "Team Ready",
-        "description": "Designed to help mentors and students work from the same data."
-      },
-      {
-        "id": "browser-friendly",
-        "title": "Browser Friendly",
-        "description": "Quick access tools for scouting workflows without extra friction."
       }
     ]
   },

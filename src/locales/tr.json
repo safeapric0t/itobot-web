@@ -12,10 +12,10 @@
     "links": {
       "home": "Ana Sayfa",
       "about": "Hakkımızda",
+      "tasarGelistir": "Tasarla Geliştir",
       "team": "Takımımız",
       "gallery": "Galeri",
       "projects": "Projeler",
-      "products": "Ürünlerimiz",
       "sponsors": "Sponsorlar",
       "contact": "İletişim"
     },
@@ -26,10 +26,10 @@
   "hero": {
     "badge": "FRC Takımı 6038",
     "title": {
-      "lineOne": "GELECEĞİ",
-      "lineTwo": "İNŞA EDİYORUZ"
+      "lineOne": "Bir fikir, ",
+      "lineTwo": "doğru ellerde gerçeğe dönüşür."
     },
-    "description": "İTOBOT 6038, teknolojiyi sadece tüketen değil üreten bireyler yetiştirmeyi hedefleyen; yenilikçi, disiplinli ve sınırları zorlayan bir vizyonla hareket eder. Geleceğin mühendislerini, bugünden birlikte inşa ediyoruz.",
+    "description": "İTOBOT 6038, İstanbul Ticaret Odası Mesleki ve Teknik Anadolu Lisesi bünyesinde faaliyet gösteren, mühendislik ve teknoloji odaklı bir FIRST Robotics Competition (FRC) takımıdır. Robotik projeler geliştirmenin ötesinde; gençleri üretmeye, problem çözmeye ve birlikte öğrenmeye teşvik eden bir takım kültürü oluşturuyoruz.\n\nMühendislik, yazılım, tasarım ve iletişimi bir araya getirerek her sezon yeni fikirler geliştiriyor, bunları gerçek dünyada çalışan sistemlere dönüştürüyoruz. Teknolojiyi yalnızca takip etmiyor; tasarlıyor, geliştiriyor ve üretiyoruz.",
     "learnMore": "Daha Fazla",
     "watchVideo": "Videoyu İzle",
     "heroImageAlt": "Aksiyon halindeki ITOBOT robotik takımı"
@@ -65,7 +65,10 @@
       "title": "ITOBOT",
       "highlight": "HAKKINDA",
       "paragraphs": [
-        "2015 yılında Samsung Akademi’nin desteğiyle kurulan İTOBOT, İstanbul Ticaret Odası’nın robotik takımı olarak faaliyet göstermektedir. Kurulduğumuz günden bu yana mühendislik, teknoloji ve inovasyon alanlarında kendini geliştiren bireyler yetiştirmeyi hedefliyor; üretmeyi, araştırmayı ve çözüm odaklı düşünmeyi merkeze alıyoruz. Katıldığımız ulusal ve uluslararası yarışmalar, projeler ve iş birlikleri sayesinde sadece teknik becerilerimizi değil, aynı zamanda ekip ruhumuzu ve liderlik yetkinliklerimizi de geliştiriyoruz. İTOBOT olarak amacımız, geleceğin mühendislerini bugünden yetiştirirken sürdürülebilir, etkili ve ilham veren projelere imza atmaktır."
+        "Bir takım, yalnızca bir robot üretmez; bilgi, deneyim ve gelecek üretir. 2015 yılında Samsung Akademi’nin desteğiyle kurulan İTOBOT 6038, İstanbul Ticaret Odası’nın robotik takımı olarak faaliyet gösteren bir FIRST Robotics Competition (FRC) ekibidir.",
+        "Kurulduğumuz günden bu yana mühendislik, teknoloji ve inovasyonu odağımıza alarak üreten, araştıran, sorgulayan ve çözüm geliştiren gençler yetiştirmeyi hedefliyoruz. Her sezon geliştirdiğimiz robotlar, yürüttüğümüz projeler ve hayata geçirdiğimiz çalışmalar; teknik bilgi kadar takım çalışması, iletişim, liderlik ve problem çözme becerilerimizi de geliştiriyor.",
+        "Ulusal ve uluslararası yarışmalarda edindiğimiz deneyimleri yalnızca kendi gelişimimiz için değil, robotik ve STEM kültürünü daha geniş bir topluluğa ulaştırmak için de kullanıyoruz.",
+        "İTOBOT 6038 olarak hedefimiz; bugünün teknolojisini öğrenmenin ötesine geçerek yarının problemlerine bugünden çözüm üretebilen, merak eden ve üretme cesaretine sahip bireyler yetiştirmek."
       ],
       "imageAlt": "Atölyede birlikte çalışan takım üyeleri",
       "stats": [
@@ -91,12 +94,60 @@
       "title": "FRC",
       "highlight": "HAKKINDA",
       "paragraphs": [
-        "FIRST Robotics Competition, yani kısaca FRC, lise öğrencileri için düzenlenen uluslararası bir robotik organizasyonudur. Basitçe anlatmak gerekirse; öğrenciler gerçek bir mühendislik takımı gibi çalışır, her sezon açıklanan oyuna uygun bir robot tasarlar, üretir ve ardından bu robotla turnuvalarda yarışır.",
-        "FRC sadece bir robot yapma yarışması değildir. Takımlar aynı zamanda yazılım, mekanik, elektronik, strateji, medya, sponsorluk ve takım yönetimi gibi birçok alanda birlikte çalışır. Bu yüzden öğrenciler yalnızca teknik bilgi edinmez; iletişim kurmayı, sorumluluk almayı, baskı altında karar vermeyi ve ekip halinde üretmeyi de öğrenir.",
-        "Yarışma kısmı oldukça heyecanlıdır çünkü robotlar sahada belirli görevleri yerine getirerek puan toplar. Ancak FRC'nin asıl değeri, öğrencilere gerçek hayattaki mühendislik sürecini deneyimletmesidir. Mentorlar rehberlik eder, öğrenciler fikir üretir, sorun çözer ve ortaya tamamen kendi emeğiyle gelişen bir takım kültürü çıkar."
+        "Robotun ötesinde, gerçek bir mühendislik deneyimi.",
+        "FIRST Robotics Competition (FRC), lise öğrencilerini gerçek dünyadaki mühendislik süreçleriyle buluşturan, uluslararası bir robotik ve inovasyon organizasyonudur.",
+        "Her sezon yeni bir oyun açıklanır ve takımlar sınırlı bir süre içerisinde bu oyunun gerekliliklerine uygun tasarım, mühendislik, yazılım ve üretim süreçlerini yöneterek kendi robotlarını geliştirir. Ardından takımlar, robotlarını ulusal ve uluslararası turnuvalarda diğer ekiplerle karşılaştırır.",
+        "Ancak FRC yalnızca robot geliştirmekten ibaret değildir. Mekanik, yazılım ve elektronik gibi teknik alanların yanında strateji, iletişim, medya, sponsorluk, organizasyon ve takım yönetimi de sürecin önemli parçalarıdır. Öğrenciler bu süreçte yalnızca teknik beceriler kazanmaz; aynı zamanda birlikte çalışmayı, sorumluluk almayı, problem çözmeyi ve hızlı karar vermeyi deneyimler.",
+        "FRC'nin en güçlü yönlerinden biri ise öğrencilerin sürecin merkezinde olmasıdır. Mentorlar yol gösterir, öğrenciler üretir. Her fikir, her hata ve her çözüm takımın deneyimine dönüşür.",
+        "Sonuçta ortaya yalnızca yarışan bir robot değil; mühendislik, takım çalışması ve sürekli gelişim kültürüyle büyüyen bir ekip çıkar."
       ],
       "imageAlt": "FIRST Robotics Competition saha mücadelesi"
     }
+  },
+  "tasarGelistir": {
+    "badge": "MEB Robot Yarışması",
+    "title": "TASARLA",
+    "highlight": "GELİŞTİR",
+    "description": "Milli Eğitim Bakanlığı tarafından düzenlenen Tasarla Geliştir Robot Yarışması, öğrencilerin tasarım, yazılım, elektronik ve üretim becerilerini tek bir robot üzerinde birleştirdiği ulusal bir platformdur. İTOBOT 6038 olarak bu sahada da aynı heyecanla yer alıyor; fikirden ürüne uzanan yolculuğumuzu bu sayfada paylaşıyoruz.",
+    "introTitle": "YARIŞMA",
+    "introHighlight": "HAKKINDA",
+    "introParagraphs": [
+      "Tasarla Geliştir, öğrencilerin teknik becerilerini gerçek bir ürüne dönüştürdüğü, MEB bünyesinde düzenlenen ulusal bir robot yarışmasıdır. Takımlar; belirlenen görevlere uygun robotlarını tasarlar, geliştirir ve robotlarını jüriye ve ziyaretçilere sunar.",
+      "Yarışma; tasarımın yanı sıra iletişim, sunum ve takım çalışmasını da ölçer. Bu yüzden bizim için yalnızca bir yarışma değil; mühendislik sürecini baştan sona deneyimlediğimiz bir sahadır."
+    ],
+    "aboutTitle": "BİZ",
+    "aboutHighlight": "KİMİZ",
+    "aboutLead": "FRC sahasında kazandığımız deneyimi Tasarla Geliştir sahnesine de taşıdık. Aynı ekip, aynı üretme anlayışı:",
+    "galleryBadge": "Tasarla Geliştir Arşivi",
+    "galleryTitle": "FOTOĞRAF",
+    "galleryHighlight": "GALERİSİ",
+    "galleryDescription": "Tasarla Geliştir sahasından kareler: atölye, saha ve ekip. Fotoğraflar eklendikçe bu arşiv büyüyecek.",
+    "galleryEmptyTitle": "Fotoğraflar çok yakında",
+    "galleryEmptyDescription": "Bu alana Tasarla Geliştir fotoğrafları eklenecek. Fotoğrafları public/assets/images/tasarla-gelistir/ klasörüne atıp aşağıdaki listeye eklemen yeterli.",
+    "galleryImages": [],
+    "timelineTitle": "YARIŞMA",
+    "timelineHighlight": "SERÜVENİ",
+    "timelineDescription": "İki katılım, iki güçlü performans. Sahada ve saha dışında elde ettiğimiz sonuçlar:",
+    "timeline": [
+      {
+        "title": "1. Yarışma",
+        "summary": "İlk katılımımızda hem robotumuzla hem sunumlarımızla güçlü bir izlenim bıraktık.",
+        "achievements": [
+          "Genel 3.lük",
+          "İletişim Ödülü",
+          "Tasarım 2.lik Ödülü"
+        ]
+      },
+      {
+        "title": "2. Yarışma",
+        "summary": "İkinci katılımımızda sıralama turlarını zirvede tamamladık, eleme turlarında da iddiamızı koruduk.",
+        "achievements": [
+          "Qualifikasyon 1.lik",
+          "Eliminasyon 3.lük",
+          "Tasarım Ödülü"
+        ]
+      }
+    ]
   },
   "team": {
     "title": "TAKIM",
@@ -462,57 +513,6 @@
       }
     ]
   },
-  "products": {
-    "badge": "Team 6038 Ürünleri",
-    "title": "GELİŞTİRDİĞİMİZ",
-    "highlight": "ÜRÜNLER",
-    "description": "Team 6038, FRC takımlarının daha akıllı scout yapmasına, daha hızlı hareket etmesine ve yarışma sırasında düzenli kalmasına yardımcı olan araçlar geliştirir.",
-    "items": [
-      {
-        "id": "scouting-platform",
-        "title": "Scouting Platformu",
-        "subtitle": "scouting.team6038.com",
-        "description": "FRC takımları için maç scout'u, takım takibi, pit notları ve yarışma günü koordinasyonunu daha düzenli hale getiren bir platform.",
-        "href": "https://scouting.team6038.com",
-        "cta": "Platformu Aç",
-        "highlights": [
-          "Canlı scout akışı",
-          "Merkezi takım verisi",
-          "Team 6038 tarafından geliştirildi"
-        ]
-      },
-      {
-        "id": "frc-scouting-pro",
-        "title": "FRC Scouting Pro",
-        "subtitle": "Chrome Eklentisi",
-        "description": "Verilere daha hızlı ulaşmak ve daha akıcı bir scout süreci yürütmek isteyen takımlar için tarayıcı içinde çalışan pratik bir iş akışı aracı.",
-        "href": "https://chromewebstore.google.com/detail/frc-scouting-pro/bbahpbkigemhdgjhlmconmlkjnoflehp",
-        "cta": "Chrome Mağazasında Aç",
-        "highlights": [
-          "Tarayıcıdan hızlı erişim",
-          "Daha hızlı veri arama",
-          "Team 6038 tarafından üretildi"
-        ]
-      }
-    ],
-    "benefits": [
-      {
-        "id": "scouting-focused",
-        "title": "Scout Odaklı",
-        "description": "Genel paneller yerine gerçek yarışma kullanım senaryoları etrafında geliştirildi."
-      },
-      {
-        "id": "team-ready",
-        "title": "Takım Hazır",
-        "description": "Mentorların ve öğrencilerin aynı veri üzerinde birlikte çalışabilmesi için tasarlandı."
-      },
-      {
-        "id": "browser-friendly",
-        "title": "Tarayıcı Dostu",
-        "description": "Scout iş akışına ekstra yük bindirmeden hızlı erişim sağlayan araçlar sunar."
-      }
-    ]
-  },
   "projects": {
     "badge": "ITOBOT Arsivi",
     "title": "TAKIM",
@@ -595,7 +595,7 @@
       },
       {
         "title": "E-posta",
-        "value": "info@team6038.com ve itobot6038@gmail.com"
+        "value": "itobot6038@gmail.com"
       }
     ],
     "mapTitle": "Konumumuz",

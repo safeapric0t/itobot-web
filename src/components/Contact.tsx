@@ -11,9 +11,9 @@ const detailIcons = [MapPin, Mail, Phone] as const;
 const mapsUrl = "https://maps.app.goo.gl/243Z32KNudAgtvux6";
 const mapsEmbedUrl =
   "https://www.google.com/maps?q=41.0356453,28.917206&z=17&output=embed";
-const instagramUrl = "https://www.instagram.com/itobot6038/";
-const primaryEmail = "info@team6038.com";
-const secondaryEmail = "itobot6038@gmail.com";
+const instagramUrl = "https://www.instagram.com/teamitobot/";
+const primaryEmail = "itobot6038@gmail.com";
+const secondaryEmail = "info@team6038.com";
 
 export function Contact() {
   const { messages } = useTranslations();
@@ -60,7 +60,7 @@ export function Contact() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
-              <h2 className="mb-6 text-5xl font-heading font-bold">
+              <h2 className="mb-6 font-hero text-2xl font-bold italic leading-tight sm:text-3xl md:text-4xl lg:text-5xl">
                 {contact.title}{" "}
                 <span className="text-primary">{contact.highlight}</span>
               </h2>
@@ -111,14 +111,14 @@ export function Contact() {
                   rel="noreferrer"
                   className="mb-4 flex items-center gap-4 rounded-xl border border-primary/10 bg-background/60 p-4 transition-colors hover:border-primary/30"
                 >
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-pink-500 via-fuchsia-500 to-orange-400 text-white shadow-lg shadow-pink-500/20">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-primary/15 bg-background text-primary">
                     <Instagram className="h-5 w-5" />
                   </div>
                   <div>
                     <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
                       Instagram
                     </p>
-                    <p className="font-medium text-white">@itobot6038</p>
+                    <p className="font-medium text-white">@teamitobot</p>
                   </div>
                 </a>
 

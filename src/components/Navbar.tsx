@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { motion } from "motion/react";
-import { Camera, ClipboardList, Cpu, Heart, Mail, Menu, Users } from "lucide-react";
+import { Camera, ClipboardList, Cpu, Heart, Mail, Menu, Rocket, Users } from "lucide-react";
 import { Link, NavLink, useNavigate } from "react-router-dom";
 
 import { Button } from "@/components/ui/Button";
@@ -14,9 +14,9 @@ import { LanguageSwitcher } from "./LanguageSwitcher";
 const navIcons: Record<AppRouteKey, typeof Cpu> = {
   home: Cpu,
   about: Users,
+  tasarGelistir: Rocket,
   gallery: Camera,
   projects: ClipboardList,
-  products: Cpu,
   sponsors: Heart,
   contact: Mail,
   join: Users,

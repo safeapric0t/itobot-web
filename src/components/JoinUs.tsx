@@ -18,7 +18,7 @@ export function JoinUs() {
           <Badge className="mb-5 bg-primary text-primary-foreground">
             {joinPage.badge}
           </Badge>
-          <h1 className="mb-6 font-heading text-4xl font-bold leading-none sm:text-5xl md:text-7xl">
+          <h1 className="mb-6 font-hero text-2xl font-bold italic leading-tight sm:text-3xl md:text-4xl lg:text-5xl">
             {joinPage.title}{" "}
             <span className="text-primary">{joinPage.highlight}</span>
           </h1>
@@ -31,12 +31,12 @@ export function JoinUs() {
           initial={{ opacity: 0, y: 28 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1 }}
-          className="mx-auto max-w-5xl overflow-hidden rounded-[2rem] border border-primary/15 bg-gradient-to-br from-secondary/55 via-background to-secondary/20 p-3 shadow-[0_20px_60px_rgba(8,22,58,0.35)] sm:p-4"
+          className="mx-auto max-w-5xl overflow-hidden rounded-2xl border border-primary/15 bg-secondary/20 p-3 sm:p-4"
         >
           <iframe
             src="https://docs.google.com/forms/d/e/1FAIpQLScWsl7UvbRif2k6XIg52r7seGluzOwgQPxbzdMVbWyGnKcXFA/viewform?embedded=true"
             title={joinPage.iframeTitle}
-            className="min-h-[75vh] w-full rounded-[1.5rem] bg-background"
+            className="min-h-[75vh] w-full rounded-xl bg-background"
             style={{ border: 0 }}
           >
             Loading...
