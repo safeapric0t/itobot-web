@@ -9,8 +9,8 @@ const statIcons = [Zap, Award, Globe, Heart] as const;
 export function About() {
   const { messages } = useTranslations();
   const teamSection = messages.about.team;
-  const frcSection = messages.about.frc;
   const stats = teamSection.stats ?? [];
+  const competitions = messages.competitionMenu.items;
 
   return (
     <div className="bg-background">
@@ -32,6 +32,22 @@ export function About() {
                 {teamSection.paragraphs.map((paragraph) => (
                   <p key={paragraph}>{paragraph}</p>
                 ))}
+              </div>
+
+              <div className="mt-8">
+                <p className="mb-3 text-xs font-semibold uppercase tracking-[0.24em] text-primary">
+                  {messages.competitionMenu.title}
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {competitions.map((competition) => (
+                    <span
+                      key={competition.id}
+                      className="rounded-lg border border-primary/15 bg-primary/5 px-3 py-2 text-sm font-medium"
+                    >
+                      {competition.title}
+                    </span>
+                  ))}
+                </div>
               </div>
 
               <div className="mt-12 grid grid-cols-2 gap-4">
@@ -80,46 +96,6 @@ export function About() {
         </div>
       </section>
 
-      <section className="bg-secondary/20 py-24">
-        <div className="container mx-auto px-4">
-          <div className="grid items-center gap-16 lg:grid-cols-2">
-            <motion.div
-              initial={{ opacity: 0, x: -50 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8 }}
-              className="order-2 lg:order-1"
-            >
-              <div className="aspect-[16/9] overflow-hidden rounded-2xl border border-primary/20">
-                <img
-                  src="/assets/images/gallery-images/robot.jpg"
-                  alt={frcSection.imageAlt}
-                  className="h-full w-full object-cover"
-                />
-              </div>
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6 }}
-              className="order-1 lg:order-2"
-            >
-              <h2 className="mb-8 font-hero text-2xl font-bold italic leading-tight sm:text-3xl md:text-4xl lg:text-5xl">
-                {frcSection.title}{" "}
-                <span className="text-primary">{frcSection.highlight}</span>
-              </h2>
-
-              <div className="space-y-6 text-lg leading-relaxed text-muted-foreground">
-                {frcSection.paragraphs.map((paragraph) => (
-                  <p key={paragraph}>{paragraph}</p>
-                ))}
-              </div>
-            </motion.div>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }

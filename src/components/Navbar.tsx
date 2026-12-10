@@ -1,33 +1,60 @@
 import { useEffect, useState } from "react";
 import { motion } from "motion/react";
-import { Camera, ClipboardList, Cpu, Heart, Mail, Menu, Rocket, Users } from "lucide-react";
-import { Link, NavLink, useNavigate } from "react-router-dom";
+import {
+  Camera,
+  ChevronDown,
+  ClipboardList,
+  Cpu,
+  Heart,
+  Mail,
+  Menu,
+  Trophy,
+  Users,
+} from "lucide-react";
+import { Link, NavLink, useLocation, useNavigate } from "react-router-dom";
 
 import { Button } from "@/components/ui/Button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { useTranslations } from "@/i18n/I18nProvider";
-import { appRoutes, navigationRoutes, type AppRouteKey } from "@/i18n/routes";
+import { appRoutes, navigationRoutes } from "@/i18n/routes";
 import { cn } from "@/lib/utils";
 
 import { LanguageSwitcher } from "./LanguageSwitcher";
 
-const navIcons: Record<AppRouteKey, typeof Cpu> = {
+type NavigationKey = (typeof navigationRoutes)[number]["key"];
+
+const navIcons: Record<NavigationKey, typeof Cpu> = {
   home: Cpu,
   about: Users,
-  tasarGelistir: Rocket,
   gallery: Camera,
   projects: ClipboardList,
   sponsors: Heart,
   contact: Mail,
-  join: Users,
-  adminProjects: Cpu,
 };
+
+function getCompetitionPath(id: string) {
+  switch (id) {
+    case "frc":
+      return appRoutes.frc;
+    case "ftc":
+      return appRoutes.ftc;
+    case "tasarGelistir":
+      return appRoutes.tasarGelistir;
+    default:
+      throw new Error(`Unsupported competition menu item: ${id}`);
+  }
+}
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isCompetitionMenuOpen, setIsCompetitionMenuOpen] = useState(false);
+  const [isMobileCompetitionMenuOpen, setIsMobileCompetitionMenuOpen] =
+    useState(false);
   const navigate = useNavigate();
-  const { localizedPath, t } = useTranslations();
+  const location = useLocation();
+  const { localizedPath, messages, t } = useTranslations();
+  const competitionMenu = messages.competitionMenu;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -37,6 +64,11 @@ export function Navbar() {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  useEffect(() => {
+    setIsCompetitionMenuOpen(false);
+    setIsMobileCompetitionMenuOpen(false);
+  }, [location.pathname]);
 
   const localizedNavLinks = navigationRoutes.map((route) => ({
     ...route,
@@ -87,6 +119,72 @@ export function Navbar() {
             </NavLink>
           ))}
 
+          <div
+            className="relative"
+            onMouseEnter={() => setIsCompetitionMenuOpen(true)}
+            onMouseLeave={() => setIsCompetitionMenuOpen(false)}
+          >
+            <button
+              type="button"
+              aria-expanded={isCompetitionMenuOpen}
+              aria-controls="desktop-competition-menu"
+              onClick={() => setIsCompetitionMenuOpen(true)}
+              onKeyDown={(event) => {
+                if (event.key === "Escape") {
+                  setIsCompetitionMenuOpen(false);
+                }
+              }}
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-foreground/80 transition-colors hover:text-primary"
+            >
+              <Trophy className="h-4 w-4 text-primary" />
+              {competitionMenu.label}
+              <ChevronDown
+                className={`h-4 w-4 transition-transform ${
+                  isCompetitionMenuOpen ? "rotate-180" : ""
+                }`}
+              />
+            </button>
+            {isCompetitionMenuOpen ? (
+              <div
+                id="desktop-competition-menu"
+                className="absolute right-0 top-full z-[60] w-[min(70rem,calc(100vw-2rem))] rounded-2xl border border-primary/20 bg-background/98 p-5 shadow-2xl backdrop-blur-xl"
+              >
+                <div className="mb-4">
+                  <h2 className="font-heading text-lg font-bold">
+                    {competitionMenu.title}
+                  </h2>
+                  <p className="mt-1 text-sm text-muted-foreground">
+                    {competitionMenu.description}
+                  </p>
+                </div>
+                <div className="grid grid-cols-3 gap-4">
+                  {competitionMenu.items.map((item) => (
+                    <Link
+                      key={item.id}
+                      to={localizedPath(getCompetitionPath(item.id))}
+                      onClick={() => setIsCompetitionMenuOpen(false)}
+                      className="group overflow-hidden rounded-xl border border-primary/10 bg-card/60 transition-colors hover:border-primary/35 hover:bg-primary/5"
+                    >
+                      <img
+                        src={item.image}
+                        alt={item.imageAlt}
+                        className="aspect-[16/8] w-full object-cover"
+                      />
+                      <div className="p-4">
+                        <h3 className="mb-2 font-heading text-base font-bold group-hover:text-primary">
+                          {item.title}
+                        </h3>
+                        <p className="text-xs leading-relaxed text-muted-foreground">
+                          {item.description}
+                        </p>
+                      </div>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            ) : null}
+          </div>
+
           <LanguageSwitcher />
 
           <Button
@@ -100,15 +198,17 @@ export function Navbar() {
 
         <div className="shrink-0 md:hidden">
           <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
-            <SheetTrigger asChild>
-              <Button
-                variant="ghost"
-                size="icon"
-                className="rounded-full border border-primary/20 bg-background/60 backdrop-blur-sm"
-              >
-                <Menu className="h-5 w-5" />
-              </Button>
-            </SheetTrigger>
+            <SheetTrigger
+              render={
+                <Button
+                  variant="ghost"
+                  size="icon"
+                  className="rounded-full border border-primary/20 bg-background/60 backdrop-blur-sm"
+                >
+                  <Menu className="h-5 w-5" />
+                </Button>
+              }
+            />
 
             <SheetContent
               side="right"
@@ -137,7 +237,7 @@ export function Navbar() {
                 />
               </div>
 
-              <div className="flex flex-col gap-3">
+              <div className="flex max-h-[calc(100vh-12rem)] flex-col gap-3 overflow-y-auto pb-2">
                 {localizedNavLinks.map((link) => (
                   <NavLink
                     key={link.key}
@@ -157,6 +257,58 @@ export function Navbar() {
                     {link.label}
                   </NavLink>
                 ))}
+
+                <div className="rounded-2xl border border-primary/10 bg-secondary/15 p-3">
+                  <button
+                    type="button"
+                    aria-expanded={isMobileCompetitionMenuOpen}
+                    aria-controls="mobile-competition-menu"
+                    onClick={() =>
+                      setIsMobileCompetitionMenuOpen((open) => !open)
+                    }
+                    className="flex w-full items-center gap-3 px-1 py-2 text-left text-base font-medium"
+                  >
+                    <Trophy className="h-5 w-5 text-primary" />
+                    <span className="flex-1">{competitionMenu.label}</span>
+                    <ChevronDown
+                      className={`h-4 w-4 transition-transform ${
+                        isMobileCompetitionMenuOpen ? "rotate-180" : ""
+                      }`}
+                    />
+                  </button>
+                  {isMobileCompetitionMenuOpen ? (
+                    <div
+                      id="mobile-competition-menu"
+                      className="mt-2 flex flex-col gap-2 border-t border-primary/10 pt-3"
+                    >
+                      {competitionMenu.items.map((item) => (
+                        <Link
+                          key={item.id}
+                          to={localizedPath(getCompetitionPath(item.id))}
+                          onClick={() => {
+                            setIsMobileMenuOpen(false);
+                            setIsMobileCompetitionMenuOpen(false);
+                          }}
+                          className="flex items-center gap-3 rounded-xl border border-primary/10 bg-background/60 p-2 transition-colors hover:border-primary/30"
+                        >
+                          <img
+                            src={item.image}
+                            alt={item.imageAlt}
+                            className="h-14 w-16 shrink-0 rounded-lg object-cover"
+                          />
+                          <span className="min-w-0">
+                            <span className="block text-sm font-semibold">
+                              {item.title}
+                            </span>
+                            <span className="mt-1 block line-clamp-2 text-xs leading-relaxed text-muted-foreground">
+                              {item.description}
+                            </span>
+                          </span>
+                        </Link>
+                      ))}
+                    </div>
+                  ) : null}
+                </div>
 
                 <Button
                   className="mt-4 w-full bg-primary text-primary-foreground"

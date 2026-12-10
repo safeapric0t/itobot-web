@@ -17,6 +17,8 @@ import { buildLocalizedPath, detectPreferredLocale, isLocale } from "@/i18n/util
 import { About } from "./components/About";
 import { Contact } from "./components/Contact";
 import { Footer } from "./components/Footer";
+import { Frc } from "./components/Frc";
+import { Ftc } from "./components/Ftc";
 import { Gallery } from "./components/Gallery";
 import { Hero } from "./components/Hero";
 import { JoinUs } from "./components/JoinUs";
@@ -72,40 +74,39 @@ function LocalizedAppFrame({ locale }: { locale: Locale }) {
   const location = useLocation();
 
   return (
-    <ProjectsProvider>
-      <div className="min-h-screen bg-background text-foreground selection:bg-primary selection:text-primary-foreground">
-        <ScrollToTop />
-        <Navbar />
-        <main>
-          <AnimatePresence initial={false} mode="wait">
-            <motion.div
-              key={location.pathname}
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-            >
-              <Routes>
-                <Route index element={<HomePage />} />
-                <Route path="about" element={<About />} />
-                <Route path="tasarla-gelistir" element={<TasarGelistir />} />
-                <Route path="team" element={<Navigate replace to={`/${locale}`} />} />
-                <Route path="gallery" element={<Gallery />} />
-                <Route path="projects" element={<Projects />} />
-                <Route path="projects/:slug" element={<ProjectDetail />} />
+    <div className="min-h-screen bg-background text-foreground selection:bg-primary selection:text-primary-foreground">
+      <ScrollToTop />
+      <Navbar />
+      <main>
+        <AnimatePresence initial={false} mode="wait">
+          <motion.div
+            key={location.pathname}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+          >
+            <Routes>
+              <Route index element={<HomePage />} />
+              <Route path="about" element={<About />} />
+              <Route path="tasarla-gelistir" element={<TasarGelistir />} />
+              <Route path="ftc" element={<Ftc />} />
+              <Route path="frc" element={<Frc />} />
+              <Route path="gallery" element={<Gallery />} />
+              <Route path="projects" element={<Projects />} />
+              <Route path="projects/:slug" element={<ProjectDetail />} />
 
-                <Route path="sponsors" element={<Sponsors />} />
-                <Route path="contact" element={<Contact />} />
-                <Route path="join-us" element={<JoinUs />} />
-                <Route path="admin/projects" element={<ProjectsAdmin />} />
-                <Route path="*" element={<Navigate replace to={`/${locale}`} />} />
-              </Routes>
-            </motion.div>
-          </AnimatePresence>
-        </main>
-        <Footer />
-        <AdminLoginModal />
-      </div>
-    </ProjectsProvider>
+              <Route path="sponsors" element={<Sponsors />} />
+              <Route path="contact" element={<Contact />} />
+              <Route path="join-us" element={<JoinUs />} />
+              <Route path="admin/projects" element={<ProjectsAdmin />} />
+              <Route path="*" element={<Navigate replace to={`/${locale}`} />} />
+            </Routes>
+          </motion.div>
+        </AnimatePresence>
+      </main>
+      <Footer />
+      <AdminLoginModal />
+    </div>
   );
 }
 
@@ -128,9 +129,11 @@ function LocalizedRouteBridge() {
   };
 
   return (
-    <I18nProvider locale={locale} onLocaleChange={handleLocaleChange}>
-      <LocalizedAppFrame locale={locale} />
-    </I18nProvider>
+    <ProjectsProvider>
+      <I18nProvider locale={locale} onLocaleChange={handleLocaleChange}>
+        <LocalizedAppFrame locale={locale} />
+      </I18nProvider>
+    </ProjectsProvider>
   );
 }
 

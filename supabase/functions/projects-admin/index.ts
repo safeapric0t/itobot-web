@@ -226,6 +226,33 @@ Deno.serve(async (request) => {
       return jsonResponse({ assets: uploadedAssets });
     }
 
+    if (action === "update-site-content") {
+      const content = body.content;
+
+      if (
+        typeof content !== "object" ||
+        content === null ||
+        Array.isArray(content)
+      ) {
+        return jsonResponse({ error: "Site content must be an object." }, 400);
+      }
+
+      const { error } = await supabase.from("site_content").upsert(
+        {
+          id: "main",
+          content,
+          updated_at: new Date().toISOString(),
+        },
+        { onConflict: "id" },
+      );
+
+      if (error) {
+        throw error;
+      }
+
+      return jsonResponse({ success: true });
+    }
+
     if (action === "create-project") {
       const project = body.project as ProjectPayload;
 

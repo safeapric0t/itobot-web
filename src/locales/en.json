@@ -12,16 +12,42 @@
     "links": {
       "home": "Home",
       "about": "About Us",
-      "tasarGelistir": "Design & Develop",
-      "team": "Our Team",
       "gallery": "Gallery",
       "projects": "Projects",
-      "sponsors": "Sponsors",
+      "sponsors": "Supporters",
       "contact": "Contact"
     },
     "join": "Join Us",
     "mobileTagline": "FRC Team",
     "brandLogoAlt": "ITOBOT logo"
+  },
+  "competitionMenu": {
+    "label": "Competitions",
+    "title": "Competitions",
+    "description": "Our robotics and engineering experience across competition programs.",
+    "items": [
+      {
+        "id": "frc",
+        "title": "FIRST Robotics Competition",
+        "description": "In FRC, our team designs and builds a robot for each season's game and competes at regional and international events.",
+        "image": "/assets/images/gallery-images/game.jpg",
+        "imageAlt": "ITOBOT robot on the field during an FRC match"
+      },
+      {
+        "id": "ftc",
+        "title": "FIRST Tech Challenge",
+        "description": "FTC is an international robotics program combining mechanical, electronics, software, and strategy with more compact robots.",
+        "image": "/assets/images/gallery-images/team3.jpg",
+        "imageAlt": "Team members at a robotics event"
+      },
+      {
+        "id": "tasarGelistir",
+        "title": "Design & Develop Robotics Competition",
+        "description": "At the competition organized by Türkiye's Ministry of National Education, we bring design, manufacturing, software, and presentation together in a working robot.",
+        "image": "/assets/images/gallery-images/robot.jpg",
+        "imageAlt": "Close-up of the team's robot at a competition venue"
+      }
+    ]
   },
   "hero": {
     "badge": "FRC Team 6038",
@@ -35,8 +61,8 @@
     "heroImageAlt": "ITOBOT robotics team in action"
   },
   "sponsors": {
-    "title": "Our Sponsors",
-    "description": "We are grateful for the support of our amazing partners.",
+    "title": "Our Supporters",
+    "description": "We thank the supporters who help power our technology journey.",
     "items": [
       {
         "name": "Milwaukee",
@@ -74,7 +100,7 @@
       "stats": [
         {
           "label": "Years Active",
-          "value": "9+"
+          "value": "11+"
         },
         {
           "label": "Awards Won",
@@ -85,7 +111,7 @@
           "value": "30+"
         },
         {
-          "label": "Sponsors",
+          "label": "Supporters",
           "value": "10+"
         }
       ]
@@ -97,37 +123,76 @@
         "Beyond the robot, a real engineering experience.",
         "FIRST Robotics Competition (FRC) is an international robotics and innovation organization that brings high school students face to face with real-world engineering processes.",
         "Every season, a new game is announced, and teams manage the design, engineering, software, and manufacturing processes required for that game within a limited time to build their own robots. Teams then take their robots to national and international events and compete with other teams.",
-        "But FRC is not only about building a robot. Alongside technical fields such as mechanical, software, and electronics, strategy, communication, media, sponsorship, organization, and team management are also essential parts of the process. Through this experience, students don't just gain technical skills; they also experience working together, taking responsibility, solving problems, and making quick decisions.",
+        "But FRC is not only about building a robot. Alongside technical fields such as mechanical, software, and electronics, strategy, communication, media, supporter relations, organization, and team management are also essential parts of the process. Through this experience, students don't just gain technical skills; they also experience working together, taking responsibility, solving problems, and making quick decisions.",
         "One of FRC's greatest strengths is that students are at the center of the process. Mentors guide, and students build. Every idea, every mistake, and every solution becomes part of the team's experience.",
         "In the end, what comes out is not just a competition robot, but a team growing with a culture of engineering, teamwork, and continuous improvement."
       ],
       "imageAlt": "FIRST Robotics Competition field action"
+    },
+    "ftc": {
+      "title": "ABOUT",
+      "highlight": "FTC",
+      "paragraphs": [
+        "A fast-paced robotics experience where design, software, and team spirit come together.",
+        "FIRST Tech Challenge (FTC) is an international robotics competition where students ages 12-18 design and program their own robots.",
+        "Using a more compact field and smaller robots than FRC, FTC teams combine mechanical, electronic, software, and strategy skills to complete each season's new game challenges.",
+        "While developing their robots, students keep engineering notebooks, manage budgets and project plans, prepare for judge presentations, and collaborate with other teams.",
+        "FTC brings the learning process onto the field and develops research, rapid prototyping, test-and-improve thinking, and a strong sense of responsibility.",
+        "While competing with other teams on the field, collaboration, inclusivity, and innovative thinking remain key parts of the experience."
+      ],
+      "imageAlt": "FIRST Tech Challenge robot and team working moment"
     }
   },
   "tasarGelistir": {
     "badge": "MEB Robotics Competition",
-    "title": "DESIGN &",
-    "highlight": "DEVELOP",
-    "description": "The Tasarla Geliştir (Design & Develop) Robotics Competition, organized by the Turkish Ministry of National Education (MEB), is a national platform where students combine design, software, electronics, and manufacturing skills into a single robot. As ITOBOT 6038, we take part in this field with the same passion and share our journey from idea to product on this page.",
-    "introTitle": "ABOUT THE",
-    "introHighlight": "COMPETITION",
-    "introParagraphs": [
-      "Tasarla Geliştir is a national robotics competition organized under MEB where students turn their technical skills into a real product. Teams design and develop robots for the assigned tasks and present their robots to the jury and visitors.",
-      "The competition measures more than design: communication, presentation, and teamwork also count. For us, it is not just a competition; it is a field where we experience the entire engineering process from start to finish."
+    "title": "FROM IDEA",
+    "highlight": "TO FIELD",
+    "description": "Tasarla Geliştir is an engineering journey where ideas become working robots. At ITOBOT 6038, we work through the process together—from design decisions and mechanical fabrication to software integration and field testing.",
+    "processTitle": "HOW WE",
+    "processHighlight": "BUILD A ROBOT",
+    "processDescription": "Each season, we break down the challenge, test ideas with prototypes, and improve the robot through iteration.",
+    "processSteps": [
+      {
+        "title": "Understand and design",
+        "description": "We study the game rules and goals, then compare mechanism ideas through sketches and design decisions."
+      },
+      {
+        "title": "Build and assemble",
+        "description": "We turn selected solutions into mechanical parts and bring together the chassis, mechanisms, and electronics."
+      },
+      {
+        "title": "Integrate software",
+        "description": "We develop driver controls and robot behavior, then run the software with the mechanical and electrical systems."
+      },
+      {
+        "title": "Test and improve",
+        "description": "We test the robot against task scenarios and revisit its settings and design based on what we observe."
+      }
     ],
-    "aboutTitle": "WHO",
-    "aboutHighlight": "WE ARE",
-    "aboutLead": "We brought the experience we gained on the FRC field to the Tasarla Geliştir stage. Same team, same approach to building:",
-    "galleryBadge": "Tasarla Geliştir Archive",
-    "galleryTitle": "PHOTO",
-    "galleryHighlight": "GALLERY",
-    "galleryDescription": "Frames from the Tasarla Geliştir field: workshop, arena and team. This archive grows as photos are added.",
-    "galleryEmptyTitle": "Photos coming soon",
-    "galleryEmptyDescription": "Tasarla Geliştir photos will be added here. Just drop them into public/assets/images/tasarla-gelistir/ and add them to the list below.",
-    "galleryImages": [],
     "timelineTitle": "COMPETITION",
     "timelineHighlight": "JOURNEY",
     "timelineDescription": "Two participations, two strong performances. The results we achieved on and off the field:",
+    "galleryTitle": "OUR ROBOTS",
+    "galleryHighlight": "IN ACTION",
+    "galleryDescription": "Robot and competition moments from the team archive. CAD drawings and workshop-process images can be added once approved for publication by the PR team.",
+    "galleryImages": [
+      {
+        "src": "/assets/images/gallery-images/robot3.jpg",
+        "alt": "ITOBOT 6038 robot on the competition field"
+      },
+      {
+        "src": "/assets/images/gallery-images/robot2.jpg",
+        "alt": "Front view of the ITOBOT 6038 robot"
+      },
+      {
+        "src": "/assets/images/gallery-images/mach9.jpg",
+        "alt": "Team members gathered around the robot and field"
+      },
+      {
+        "src": "/assets/images/gallery-images/robot1.jpg",
+        "alt": "The team's competition robot and field crew"
+      }
+    ],
     "timeline": [
       {
         "title": "Competition 1",
@@ -150,8 +215,8 @@
     ]
   },
   "team": {
-    "title": "OUR",
-    "highlight": "TEAM",
+    "title": "WHO",
+    "highlight": "WE ARE",
     "description": "The dedicated students and mentors behind ITOBOT 6038, organized by departments.",
     "socialLabels": {
       "linkedin": "LinkedIn profile",
@@ -346,6 +411,9 @@
     "featuredLabel": "Featured Frame",
     "featuredTitle": "Competition energy, workshop grit, team memory.",
     "featuredDescription": "This page brings together the images that best represent how ITOBOT builds, competes, and grows as a team.",
+    "closePreview": "Close image preview",
+    "previousImage": "Previous photo",
+    "nextImage": "Next photo",
     "categories": [
       {
         "id": "competition",
@@ -542,9 +610,38 @@
     "restrictedTitle": "Restricted Area",
     "restrictedDescription": "This panel is only available after the hidden footer-logo login.",
     "openLoginAction": "Open Login",
-    "panelBadge": "Projects Control",
-    "panelTitle": "Projects Admin",
-    "panelDescription": "Create, edit, publish, or remove project posts. Changes are stored centrally in Supabase and appear for every visitor.",
+    "panelBadge": "ITOBOT CONTENT STUDIO",
+    "panelTitle": "Site Admin",
+    "panelDescription": "Manage team, competitions, Design & Build, gallery, and project content in one place.",
+    "dashboardContent": "Site Content",
+    "dashboardProjects": "Projects",
+    "statProjects": "Projects",
+    "statTeamMembers": "Team Members",
+    "statGalleryImages": "Gallery Images",
+    "contentEditorTitle": "Edit page content",
+    "contentEditorDescription": "Content is stored separately in Turkish and English. Saved changes appear on the corresponding page immediately.",
+    "contentSectionTeam": "Team",
+    "contentSectionAbout": "FTC / FRC",
+    "contentSectionDesign": "Design & Build",
+    "contentSectionGallery": "Photo Gallery",
+    "contentSectionCompetitionMenu": "Competitions Menu",
+    "contentLanguageLabel": "Editing language",
+    "contentEditorHelp": "Edit the content as JSON. Fields and value types must match the page structure; the content is validated before saving.",
+    "contentRawEditor": "Advanced JSON editor",
+    "contentAddItem": "Add item",
+    "contentRemoveItem": "Remove",
+    "contentSave": "Save content",
+    "contentReset": "Restore saved content",
+    "contentSaved": "Content saved successfully.",
+    "contentSaveError": "Content could not be saved. Check your session and Supabase Edge Function settings.",
+    "contentInvalidJson": "Invalid JSON. Check punctuation and quotation marks.",
+    "contentInvalidShape": "The content does not match the page structure. Keep the default fields and value types.",
+    "contentLoadError": "Site content could not be loaded.",
+    "contentMigrationHint": "First apply supabase/migrations/20261210174500_site_content.sql and redeploy the projects-admin Edge Function.",
+    "contentUploadTitle": "Upload page images",
+    "contentUploadDescription": "Upload one or more images. Use the resulting URLs in the corresponding image fields in the JSON.",
+    "contentImageUrls": "Uploaded image URLs",
+    "contentUploadError": "Images could not be uploaded. Check your Supabase Storage settings and try again.",
     "newProjectAction": "New Project",
     "logoutAction": "Log Out",
     "createProjectTitle": "Create Project",
@@ -587,7 +684,7 @@
   "contact": {
     "title": "GET IN",
     "highlight": "TOUCH",
-    "description": "Have questions about our team, sponsorship opportunities, or how to join? We would love to hear from you.",
+    "description": "Have questions about our team, support opportunities, or how to join? We would love to hear from you.",
     "details": [
       {
         "title": "Our Workshop",
@@ -609,7 +706,7 @@
       "emailLabel": "Email Address",
       "emailPlaceholder": "john@example.com",
       "subjectLabel": "Subject",
-      "subjectPlaceholder": "Sponsorship Inquiry",
+      "subjectPlaceholder": "Support Inquiry",
       "messageLabel": "Message",
       "messagePlaceholder": "Tell us more...",
       "submit": "Send Message"

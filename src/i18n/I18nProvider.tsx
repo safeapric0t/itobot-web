@@ -5,6 +5,7 @@ import type { Locale } from "./config";
 import type { Messages } from "./resources";
 import { resources } from "./resources";
 import type { TranslationKey, TranslationVariables } from "./schema";
+import { useProjects } from "@/lib/projects";
 
 interface I18nContextValue {
   locale: Locale;
@@ -27,7 +28,8 @@ export function I18nProvider({
   locale,
   onLocaleChange,
 }: I18nProviderProps) {
-  const messages = resources[locale];
+  const { siteContent } = useProjects();
+  const messages = { ...resources[locale], ...siteContent[locale] };
 
   useEffect(() => {
     document.documentElement.lang = locale;

@@ -1,7 +1,18 @@
 import { useMemo, useState, type FormEvent } from "react";
-import { PenSquare, Plus, Trash2, X } from "lucide-react";
+import {
+  FolderKanban,
+  GripVertical,
+  Images,
+  PenSquare,
+  Plus,
+  Trash2,
+  UsersRound,
+  X,
+  type LucideIcon,
+} from "lucide-react";
 
 import { ImageDropzone } from "@/components/ImageDropzone";
+import { SiteContentEditor } from "@/components/SiteContentEditor";
 import { Button } from "@/components/ui/Button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/Input";
@@ -66,12 +77,14 @@ function projectToForm(project: ProjectItem): ProjectFormState {
 }
 
 export function ProjectsAdmin() {
+  const [activeView, setActiveView] = useState<"content" | "projects">("content");
   const [editingProjectId, setEditingProjectId] = useState<string | null>(null);
   const [form, setForm] = useState<ProjectFormState>(emptyForm);
   const [error, setError] = useState("");
   const [isSaving, setIsSaving] = useState(false);
   const [isUploadingCover, setIsUploadingCover] = useState(false);
   const [isUploadingGallery, setIsUploadingGallery] = useState(false);
+  const [draggingGalleryIndex, setDraggingGalleryIndex] = useState<number | null>(null);
   const { messages } = useTranslations();
   const {
     projects,
@@ -243,16 +256,65 @@ export function ProjectsAdmin() {
           </div>
 
           <div className="flex gap-3">
-            <Button variant="outline" onClick={resetForm}>
-              <Plus className="h-4 w-4" />
-              {messages.admin.newProjectAction}
-            </Button>
+            {activeView === "projects" ? (
+              <Button variant="outline" onClick={resetForm}>
+                <Plus className="h-4 w-4" />
+                {messages.admin.newProjectAction}
+              </Button>
+            ) : null}
             <Button variant="secondary" onClick={logout}>
               {messages.admin.logoutAction}
             </Button>
           </div>
         </div>
 
+        <div className="mb-8 grid gap-4 sm:grid-cols-3">
+          {[
+            {
+              label: messages.admin.statProjects,
+              value: projects.length,
+              icon: FolderKanban,
+            },
+            {
+              label: messages.admin.statTeamMembers,
+              value: messages.team.categories.reduce(
+                (count, category) => count + category.members.length,
+                0,
+              ),
+              icon: UsersRound,
+            },
+            {
+              label: messages.admin.statGalleryImages,
+              value: messages.gallery.images.length,
+              icon: Images,
+            },
+          ].map((stat) => (
+            <AdminStatCard key={stat.label} {...stat} />
+          ))}
+        </div>
+
+        <div
+          role="tablist"
+          aria-label={messages.admin.panelTitle}
+          className="mb-8 flex w-fit max-w-full gap-1 overflow-x-auto rounded-2xl border border-primary/12 bg-card/60 p-1.5"
+        >
+          <AdminTab
+            active={activeView === "content"}
+            icon={UsersRound}
+            label={messages.admin.dashboardContent}
+            onClick={() => setActiveView("content")}
+          />
+          <AdminTab
+            active={activeView === "projects"}
+            icon={FolderKanban}
+            label={messages.admin.dashboardProjects}
+            onClick={() => setActiveView("projects")}
+          />
+        </div>
+
+        {activeView === "content" ? (
+          <SiteContentEditor />
+        ) : (
         <div className="grid gap-8 xl:grid-cols-[1.05fr_0.95fr]">
           <form
             onSubmit={handleSubmit}
@@ -426,8 +488,31 @@ export function ProjectsAdmin() {
                   {form.gallery.map((asset, index) => (
                     <div
                       key={`${asset.url}-${index}`}
-                      className="relative overflow-hidden rounded-2xl border border-primary/12"
+                      draggable
+                      onDragStart={() => setDraggingGalleryIndex(index)}
+                      onDragOver={(event) => event.preventDefault()}
+                      onDrop={(event) => {
+                        event.preventDefault();
+                        if (draggingGalleryIndex === null || draggingGalleryIndex === index) {
+                          return;
+                        }
+
+                        setForm((current) => {
+                          const reordered = [...current.gallery];
+                          const [moved] = reordered.splice(draggingGalleryIndex, 1);
+                          reordered.splice(index, 0, moved);
+                          return { ...current, gallery: reordered };
+                        });
+                        setDraggingGalleryIndex(null);
+                      }}
+                      onDragEnd={() => setDraggingGalleryIndex(null)}
+                      className={`relative cursor-move overflow-hidden rounded-2xl border border-primary/12 transition-opacity ${
+                        draggingGalleryIndex === index ? "opacity-40" : "opacity-100"
+                      }`}
                     >
+                      <div className="absolute left-2 top-2 z-10 flex h-8 w-8 items-center justify-center rounded-full bg-background/80">
+                        <GripVertical className="h-4 w-4" />
+                      </div>
                       <img
                         src={asset.url}
                         alt={`Gallery ${index + 1}`}
@@ -592,7 +677,59 @@ export function ProjectsAdmin() {
             ))}
           </div>
         </div>
+        )}
       </div>
     </section>
+  );
+}
+
+function AdminStatCard({
+  label,
+  value,
+  icon: Icon,
+}: {
+  label: string;
+  value: number;
+  icon: LucideIcon;
+}) {
+  return (
+    <div className="flex items-center justify-between rounded-2xl border border-primary/12 bg-card/60 p-5">
+      <div>
+        <p className="text-sm text-muted-foreground">{label}</p>
+        <p className="mt-1 font-heading text-3xl font-bold">{value}</p>
+      </div>
+      <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-primary/15 bg-primary/10 text-primary">
+        <Icon className="h-5 w-5" />
+      </span>
+    </div>
+  );
+}
+
+function AdminTab({
+  active,
+  icon: Icon,
+  label,
+  onClick,
+}: {
+  active: boolean;
+  icon: LucideIcon;
+  label: string;
+  onClick: () => void;
+}) {
+  return (
+    <button
+      type="button"
+      role="tab"
+      aria-selected={active}
+      onClick={onClick}
+      className={`inline-flex shrink-0 items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors ${
+        active
+          ? "bg-primary text-primary-foreground shadow-sm"
+          : "text-muted-foreground hover:bg-primary/10 hover:text-foreground"
+      }`}
+    >
+      <Icon className="h-4 w-4" />
+      {label}
+    </button>
   );
 }

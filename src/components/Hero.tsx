@@ -5,7 +5,8 @@ import { Button } from "@/components/ui/Button";
 import { useTranslations } from "@/i18n/I18nProvider";
 
 export function Hero() {
-  const { t } = useTranslations();
+  const { t, messages } = useTranslations();
+  const competitions = messages.competitionMenu.items;
 
   const handleLearnMore = () => {
     document.getElementById("about-section")?.scrollIntoView({
@@ -32,6 +33,17 @@ export function Hero() {
             <p className="mx-auto mb-8 max-w-xl whitespace-pre-line text-base leading-relaxed text-muted-foreground sm:text-lg lg:mx-0">
               {t("hero.description")}
             </p>
+
+            <div className="mx-auto mb-8 flex max-w-xl flex-wrap justify-center gap-2 lg:mx-0 lg:justify-start">
+              {competitions.map((competition) => (
+                <span
+                  key={competition.id}
+                  className="rounded-full border border-primary/20 bg-primary/5 px-3 py-1.5 text-xs font-semibold text-primary sm:text-sm"
+                >
+                  {competition.title}
+                </span>
+              ))}
+            </div>
 
             <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:justify-center lg:justify-start">
               <Button

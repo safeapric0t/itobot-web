@@ -12,8 +12,6 @@ export interface NavbarMessages {
   links: {
     home: string;
     about: string;
-    tasarGelistir: string;
-    team: string;
     gallery: string;
     projects: string;
     sponsors: string;
@@ -47,6 +45,21 @@ export interface SponsorsMessages {
   items: SponsorItem[];
 }
 
+export interface CompetitionMenuItem {
+  id: string;
+  title: string;
+  description: string;
+  image: string;
+  imageAlt: string;
+}
+
+export interface CompetitionMenuMessages {
+  label: string;
+  title: string;
+  description: string;
+  items: CompetitionMenuItem[];
+}
+
 export interface StatItem {
   label: string;
   value: string;
@@ -63,6 +76,7 @@ export interface AboutSectionMessages {
 export interface AboutMessages {
   team: AboutSectionMessages;
   frc: AboutSectionMessages;
+  ftc: AboutSectionMessages;
 }
 
 export interface TasarGelistirTimelineItem {
@@ -81,18 +95,16 @@ export interface TasarGelistirMessages {
   title: string;
   highlight: string;
   description: string;
-  introTitle: string;
-  introHighlight: string;
-  introParagraphs: string[];
-  aboutTitle: string;
-  aboutHighlight: string;
-  aboutLead: string;
-  galleryBadge: string;
+  processTitle: string;
+  processHighlight: string;
+  processDescription: string;
+  processSteps: {
+    title: string;
+    description: string;
+  }[];
   galleryTitle: string;
   galleryHighlight: string;
   galleryDescription: string;
-  galleryEmptyTitle: string;
-  galleryEmptyDescription: string;
   galleryImages: TasarGelistirGalleryImage[];
   timelineTitle: string;
   timelineHighlight: string;
@@ -146,6 +158,9 @@ export interface GalleryMessages {
   featuredLabel: string;
   featuredTitle: string;
   featuredDescription: string;
+  closePreview: string;
+  previousImage: string;
+  nextImage: string;
   categories: GalleryCategory[];
   images: GalleryImage[];
 }
@@ -199,6 +214,35 @@ export interface AdminMessages {
   panelBadge: string;
   panelTitle: string;
   panelDescription: string;
+  dashboardContent: string;
+  dashboardProjects: string;
+  statProjects: string;
+  statTeamMembers: string;
+  statGalleryImages: string;
+  contentEditorTitle: string;
+  contentEditorDescription: string;
+  contentSectionTeam: string;
+  contentSectionAbout: string;
+  contentSectionDesign: string;
+  contentSectionGallery: string;
+  contentSectionCompetitionMenu: string;
+  contentLanguageLabel: string;
+  contentEditorHelp: string;
+  contentRawEditor: string;
+  contentAddItem: string;
+  contentRemoveItem: string;
+  contentSave: string;
+  contentReset: string;
+  contentSaved: string;
+  contentSaveError: string;
+  contentInvalidJson: string;
+  contentInvalidShape: string;
+  contentLoadError: string;
+  contentMigrationHint: string;
+  contentUploadTitle: string;
+  contentUploadDescription: string;
+  contentImageUrls: string;
+  contentUploadError: string;
   newProjectAction: string;
   logoutAction: string;
   createProjectTitle: string;
@@ -277,6 +321,7 @@ export interface FooterMessages {
 export interface TranslationSchema {
   common: CommonMessages;
   navbar: NavbarMessages;
+  competitionMenu: CompetitionMenuMessages;
   hero: HeroMessages;
   sponsors: SponsorsMessages;
   about: AboutMessages;

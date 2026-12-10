@@ -12,16 +12,42 @@
     "links": {
       "home": "Ana Sayfa",
       "about": "Hakkımızda",
-      "tasarGelistir": "Tasarla Geliştir",
-      "team": "Takımımız",
       "gallery": "Galeri",
       "projects": "Projeler",
-      "sponsors": "Sponsorlar",
+      "sponsors": "Destekçiler",
       "contact": "İletişim"
     },
     "join": "Bize Katıl",
     "mobileTagline": "FRC Takımı",
     "brandLogoAlt": "ITOBOT logosu"
+  },
+  "competitionMenu": {
+    "label": "Yarışmalar",
+    "title": "Katıldığımız Yarışmalar",
+    "description": "Farklı yarışma platformlarında robotik ve mühendislik deneyimimiz.",
+    "items": [
+      {
+        "id": "frc",
+        "title": "FIRST Robotics Competition",
+        "description": "FRC’de takımımız, her sezonun oyununa yönelik robotunu tasarlayıp üretir ve ulusal/uluslararası turnuvalarda yarışır.",
+        "image": "/assets/images/gallery-images/game.jpg",
+        "imageAlt": "FRC maçı sırasında ITOBOT robotunun saha görüntüsü"
+      },
+      {
+        "id": "ftc",
+        "title": "FIRST Tech Challenge",
+        "description": "FTC; daha kompakt robotlarla mekanik, elektronik, yazılım ve stratejiyi bir araya getiren uluslararası bir yarışma programıdır.",
+        "image": "/assets/images/gallery-images/team3.jpg",
+        "imageAlt": "Robotik yarışma etkinliğinde takım üyelerinden bir kare"
+      },
+      {
+        "id": "tasarGelistir",
+        "title": "Tasarla Geliştir Robot Yarışması",
+        "description": "MEB’in düzenlediği yarışmada tasarım, üretim, yazılım ve sunum becerilerimizi çalışan bir robot üzerinde buluşturuyoruz.",
+        "image": "/assets/images/gallery-images/robot.jpg",
+        "imageAlt": "Takım robotunun yarışma alanında yakın plan görüntüsü"
+      }
+    ]
   },
   "hero": {
     "badge": "FRC Takımı 6038",
@@ -35,8 +61,8 @@
     "heroImageAlt": "Aksiyon halindeki ITOBOT robotik takımı"
   },
   "sponsors": {
-    "title": "Sponsorlarımız",
-    "description": "Harika iş ortaklarımızın desteği için minnettarız.",
+    "title": "Destekçilerimiz",
+    "description": "Teknoloji yolculuğumuza güç veren destekçilerimize teşekkür ederiz.",
     "items": [
       {
         "name": "Milwaukee",
@@ -74,7 +100,7 @@
       "stats": [
         {
           "label": "Aktif Yıl",
-          "value": "9+"
+          "value": "11+"
         },
         {
           "label": "Kazanılan Ödül",
@@ -85,7 +111,7 @@
           "value": "30+"
         },
         {
-          "label": "Sponsor",
+          "label": "Destekçi",
           "value": "10+"
         }
       ]
@@ -97,37 +123,76 @@
         "Robotun ötesinde, gerçek bir mühendislik deneyimi.",
         "FIRST Robotics Competition (FRC), lise öğrencilerini gerçek dünyadaki mühendislik süreçleriyle buluşturan, uluslararası bir robotik ve inovasyon organizasyonudur.",
         "Her sezon yeni bir oyun açıklanır ve takımlar sınırlı bir süre içerisinde bu oyunun gerekliliklerine uygun tasarım, mühendislik, yazılım ve üretim süreçlerini yöneterek kendi robotlarını geliştirir. Ardından takımlar, robotlarını ulusal ve uluslararası turnuvalarda diğer ekiplerle karşılaştırır.",
-        "Ancak FRC yalnızca robot geliştirmekten ibaret değildir. Mekanik, yazılım ve elektronik gibi teknik alanların yanında strateji, iletişim, medya, sponsorluk, organizasyon ve takım yönetimi de sürecin önemli parçalarıdır. Öğrenciler bu süreçte yalnızca teknik beceriler kazanmaz; aynı zamanda birlikte çalışmayı, sorumluluk almayı, problem çözmeyi ve hızlı karar vermeyi deneyimler.",
+        "Ancak FRC yalnızca robot geliştirmekten ibaret değildir. Mekanik, yazılım ve elektronik gibi teknik alanların yanında strateji, iletişim, medya, destekçi ilişkileri, organizasyon ve takım yönetimi de sürecin önemli parçalarıdır. Öğrenciler bu süreçte yalnızca teknik beceriler kazanmaz; aynı zamanda birlikte çalışmayı, sorumluluk almayı, problem çözmeyi ve hızlı karar vermeyi deneyimler.",
         "FRC'nin en güçlü yönlerinden biri ise öğrencilerin sürecin merkezinde olmasıdır. Mentorlar yol gösterir, öğrenciler üretir. Her fikir, her hata ve her çözüm takımın deneyimine dönüşür.",
         "Sonuçta ortaya yalnızca yarışan bir robot değil; mühendislik, takım çalışması ve sürekli gelişim kültürüyle büyüyen bir ekip çıkar."
       ],
       "imageAlt": "FIRST Robotics Competition saha mücadelesi"
+    },
+    "ftc": {
+      "title": "FTC",
+      "highlight": "HAKKINDA",
+      "paragraphs": [
+        "Tasarımın, yazılımın ve takım ruhunun birleştiği hızlı bir robotik deneyimi.",
+        "FIRST Tech Challenge (FTC), 12-18 yaş grubundaki öğrencilerin kendi robotlarını tasarlayıp programladığı uluslararası bir robotik yarışmasıdır.",
+        "FRC’ye göre daha kompakt alan ve robotlarla oynanan FTC’de takımlar, her sezon açıklanan yeni oyun görevlerini gerçekleştirmek için mekanik, elektronik, yazılım ve strateji disiplinlerini bir araya getirir.",
+        "Öğrenciler robotlarını sıfırdan geliştirirken mühendislik defteri tutar, bütçe ve proje planlaması yapar, jüri sunumlarına hazırlanır ve diğer ekiplerle iş birliği kurar.",
+        "FTC, öğrenme sürecini sahaya taşıyarak araştırma, hızlı prototipleme, test-et-geliştir yaklaşımı ve sorumluluk bilinci kazandırır.",
+        "Rakiplerimizle sahada mücadele ederken temel değer olarak grup iş birliğini, kapsayıcılığı ve yenilikçi düşünceyi ön planda tutarız."
+      ],
+      "imageAlt": "FIRST Tech Challenge robotu ve takım çalışma anı"
     }
   },
   "tasarGelistir": {
     "badge": "MEB Robot Yarışması",
-    "title": "TASARLA",
-    "highlight": "GELİŞTİR",
-    "description": "Milli Eğitim Bakanlığı tarafından düzenlenen Tasarla Geliştir Robot Yarışması, öğrencilerin tasarım, yazılım, elektronik ve üretim becerilerini tek bir robot üzerinde birleştirdiği ulusal bir platformdur. İTOBOT 6038 olarak bu sahada da aynı heyecanla yer alıyor; fikirden ürüne uzanan yolculuğumuzu bu sayfada paylaşıyoruz.",
-    "introTitle": "YARIŞMA",
-    "introHighlight": "HAKKINDA",
-    "introParagraphs": [
-      "Tasarla Geliştir, öğrencilerin teknik becerilerini gerçek bir ürüne dönüştürdüğü, MEB bünyesinde düzenlenen ulusal bir robot yarışmasıdır. Takımlar; belirlenen görevlere uygun robotlarını tasarlar, geliştirir ve robotlarını jüriye ve ziyaretçilere sunar.",
-      "Yarışma; tasarımın yanı sıra iletişim, sunum ve takım çalışmasını da ölçer. Bu yüzden bizim için yalnızca bir yarışma değil; mühendislik sürecini baştan sona deneyimlediğimiz bir sahadır."
+    "title": "FİKİRDEN",
+    "highlight": "SAHAYA",
+    "description": "Tasarla Geliştir, fikirleri çalışan robotlara dönüştürdüğümüz bir mühendislik yolculuğu. İTOBOT 6038 olarak tasarım kararlarından mekanik üretime, yazılım entegrasyonundan saha testlerine kadar süreci birlikte yürütüyoruz.",
+    "processTitle": "ROBOTU NASIL",
+    "processHighlight": "GELİŞTİRİYORUZ?",
+    "processDescription": "Her sezon problemi parçalara ayırıyor, fikirleri prototiplerle sınayıp robotu tekrar tekrar geliştiriyoruz.",
+    "processSteps": [
+      {
+        "title": "Görevi anla ve tasarla",
+        "description": "Oyun kurallarını ve hedefleri inceliyor, mekanizma fikirlerini çizim ve tasarım kararlarıyla karşılaştırıyoruz."
+      },
+      {
+        "title": "Üret ve birleştir",
+        "description": "Seçilen çözümleri mekanik parçalara dönüştürüyor; şasi, mekanizmalar ve elektronik bileşenleri bir araya getiriyoruz."
+      },
+      {
+        "title": "Yazılımı entegre et",
+        "description": "Sürücü kontrollerini ve robot davranışlarını geliştiriyor, yazılımı mekanik ve elektronik sistemlerle birlikte çalıştırıyoruz."
+      },
+      {
+        "title": "Test et ve iyileştir",
+        "description": "Robotu görev senaryolarında deniyor, gözlemlerimize göre ayarları ve tasarımı yeniden ele alıyoruz."
+      }
     ],
-    "aboutTitle": "BİZ",
-    "aboutHighlight": "KİMİZ",
-    "aboutLead": "FRC sahasında kazandığımız deneyimi Tasarla Geliştir sahnesine de taşıdık. Aynı ekip, aynı üretme anlayışı:",
-    "galleryBadge": "Tasarla Geliştir Arşivi",
-    "galleryTitle": "FOTOĞRAF",
-    "galleryHighlight": "GALERİSİ",
-    "galleryDescription": "Tasarla Geliştir sahasından kareler: atölye, saha ve ekip. Fotoğraflar eklendikçe bu arşiv büyüyecek.",
-    "galleryEmptyTitle": "Fotoğraflar çok yakında",
-    "galleryEmptyDescription": "Bu alana Tasarla Geliştir fotoğrafları eklenecek. Fotoğrafları public/assets/images/tasarla-gelistir/ klasörüne atıp aşağıdaki listeye eklemen yeterli.",
-    "galleryImages": [],
     "timelineTitle": "YARIŞMA",
     "timelineHighlight": "SERÜVENİ",
     "timelineDescription": "İki katılım, iki güçlü performans. Sahada ve saha dışında elde ettiğimiz sonuçlar:",
+    "galleryTitle": "ROBOTLARIMIZ",
+    "galleryHighlight": "SAHADA",
+    "galleryDescription": "Takım arşivimizden robot ve yarışma anları. CAD çizimleri ve atölye sürecine ait görseller PR ekibinin paylaşım onayıyla eklenecek.",
+    "galleryImages": [
+      {
+        "src": "/assets/images/gallery-images/robot3.jpg",
+        "alt": "ITOBOT 6038 robotu yarışma sahasında"
+      },
+      {
+        "src": "/assets/images/gallery-images/robot2.jpg",
+        "alt": "ITOBOT 6038 robotunun önden görünümü"
+      },
+      {
+        "src": "/assets/images/gallery-images/mach9.jpg",
+        "alt": "Takım üyeleri robot ve saha çevresinde"
+      },
+      {
+        "src": "/assets/images/gallery-images/robot1.jpg",
+        "alt": "Takımın yarışma robotu ve saha ekibi"
+      }
+    ],
     "timeline": [
       {
         "title": "1. Yarışma",
@@ -150,8 +215,8 @@
     ]
   },
   "team": {
-    "title": "TAKIM",
-    "highlight": "KADROSU",
+    "title": "BİZ",
+    "highlight": "KİMİZ",
     "description": "ITOBOT 6038'i ileri taşıyan özverili öğrenciler ve mentorlar, departmanlara göre düzenlenmiştir.",
     "socialLabels": {
       "linkedin": "LinkedIn profili",
@@ -346,6 +411,9 @@
     "featuredLabel": "Öne Çıkan Kare",
     "featuredTitle": "Yarışma temposu, atölye emeği, takım hafızası.",
     "featuredDescription": "Bu sayfa, ITOBOT'un nasıl üretip yarıştığını ve ekip olarak nasıl büyüdüğünü anlatan en güçlü kareleri bir araya getirir.",
+    "closePreview": "Görsel önizlemesini kapat",
+    "previousImage": "Önceki fotoğraf",
+    "nextImage": "Sonraki fotoğraf",
     "categories": [
       {
         "id": "competition",
@@ -542,9 +610,38 @@
     "restrictedTitle": "Kisitli Alan",
     "restrictedDescription": "Bu panel yalnizca footer logosundaki gizli giris sonrasinda acilir.",
     "openLoginAction": "Girisi Ac",
-    "panelBadge": "Projeler Kontrol",
-    "panelTitle": "Projeler Admin Paneli",
-    "panelDescription": "Proje icerikleri olustur, duzenle, yayina al veya kaldir. Degisiklikler Supabase uzerinde merkezi olarak saklanir ve herkes icin gorunur.",
+    "panelBadge": "ITOBOT YONETIM MERKEZI",
+    "panelTitle": "Site Yönetim Paneli",
+    "panelDescription": "Takım, yarışmalar, Tasarla/Geliştir, galeri ve proje içeriklerini tek yerden yönetin.",
+    "dashboardContent": "Site İçerikleri",
+    "dashboardProjects": "Projeler",
+    "statProjects": "Proje",
+    "statTeamMembers": "Takım Üyesi",
+    "statGalleryImages": "Galeri Görseli",
+    "contentEditorTitle": "Sayfa içeriklerini düzenle",
+    "contentEditorDescription": "İçerikler Türkçe ve İngilizce ayrı saklanır. Kaydedilen değişiklikler ilgili sayfada hemen yayınlanır.",
+    "contentSectionTeam": "Takım",
+    "contentSectionAbout": "FTC / FRC",
+    "contentSectionDesign": "Tasarla / Geliştir",
+    "contentSectionGallery": "Fotoğraf galerisi",
+    "contentSectionCompetitionMenu": "Yarışmalar menüsü",
+    "contentLanguageLabel": "Düzenleme dili",
+    "contentEditorHelp": "İçeriği JSON biçiminde düzenleyin. Alan ve veri türleri sayfa yapısıyla uyumlu olmalı; kaydetmeden önce biçim kontrol edilir.",
+    "contentRawEditor": "Gelişmiş JSON düzenleyici",
+    "contentAddItem": "Öğe ekle",
+    "contentRemoveItem": "Kaldır",
+    "contentSave": "İçeriği kaydet",
+    "contentReset": "Kaydedilmiş içeriğe dön",
+    "contentSaved": "İçerik başarıyla kaydedildi.",
+    "contentSaveError": "İçerik kaydedilemedi. Oturumunuzu ve Supabase Edge Function ayarlarını kontrol edin.",
+    "contentInvalidJson": "JSON biçimi geçersiz. Ayraçları ve tırnak işaretlerini kontrol edin.",
+    "contentInvalidShape": "İçerik sayfa yapısıyla uyuşmuyor. Varsayılan alanları ve veri türlerini koruyun.",
+    "contentLoadError": "Site içerikleri yüklenemedi.",
+    "contentMigrationHint": "Önce supabase/migrations/20261210174500_site_content.sql dosyasını uygulayın ve projects-admin Edge Function'ını yeniden deploy edin.",
+    "contentUploadTitle": "Sayfa görsellerini yükle",
+    "contentUploadDescription": "Bir veya daha fazla görsel yükleyin. Dönen URL'leri ilgili JSON görsel alanlarında kullanabilirsiniz.",
+    "contentImageUrls": "Yüklenen görsel URL'leri",
+    "contentUploadError": "Görseller yüklenemedi. Supabase Storage ayarlarını kontrol edip tekrar deneyin.",
     "newProjectAction": "Yeni Proje",
     "logoutAction": "Cikis Yap",
     "createProjectTitle": "Proje Olustur",
@@ -587,7 +684,7 @@
   "contact": {
     "title": "BİZE",
     "highlight": "ULAŞIN",
-    "description": "Takımımız, sponsorluk fırsatları veya bize nasıl katılabileceğiniz hakkında sorularınız mı var? Sizden haber almaktan memnuniyet duyarız.",
+    "description": "Takımımız, destek olma fırsatları veya bize nasıl katılabileceğiniz hakkında sorularınız mı var? Sizden haber almaktan memnuniyet duyarız.",
     "details": [
       {
         "title": "Atölyemiz",
@@ -609,7 +706,7 @@
       "emailLabel": "E-posta Adresi",
       "emailPlaceholder": "ada@example.com",
       "subjectLabel": "Konu",
-      "subjectPlaceholder": "Sponsorluk Talebi",
+      "subjectPlaceholder": "Destek Talebi",
       "messageLabel": "Mesaj",
       "messagePlaceholder": "Bize biraz daha bilgi verin...",
       "submit": "Mesaj Gönder"

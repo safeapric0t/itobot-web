@@ -11,6 +11,14 @@ import type { Locale } from "@/i18n/config";
 
 import type { Database, Json } from "./database.types";
 import { isSupabaseConfigured, supabase } from "./supabase";
+import {
+  emptySiteContent,
+  isManagedContentValue,
+  parseSiteContent,
+  type ManagedContentSection,
+  type ManagedContentValue,
+  type SiteContent,
+} from "./siteContent";
 
 export interface LocalizedProjectText {
   tr: string;
@@ -45,6 +53,9 @@ interface AdminCredentials {
 
 interface ProjectsContextValue {
   projects: ProjectItem[];
+  siteContent: SiteContent;
+  siteContentLoaded: boolean;
+  siteContentError: string;
   isLoading: boolean;
   error: string;
   supabaseConfigured: boolean;
@@ -58,6 +69,11 @@ interface ProjectsContextValue {
   updateProject: (projectId: string, project: Omit<ProjectItem, "id">) => Promise<void>;
   deleteProject: (project: ProjectItem) => Promise<void>;
   uploadImages: (files: File[]) => Promise<UploadedAsset[]>;
+  saveSiteContent: (
+    locale: Locale,
+    section: ManagedContentSection,
+    value: ManagedContentValue,
+  ) => Promise<void>;
   getProjectBySlug: (slug: string) => ProjectItem | undefined;
 }
 
@@ -65,6 +81,7 @@ type ProjectRow = Database["public"]["Tables"]["projects"]["Row"];
 
 const ADMIN_SESSION_KEY = "itobot.projects.admin.session";
 const PROJECTS_FUNCTION = "projects-admin";
+const SITE_CONTENT_ID = "main";
 
 const seedProjects: ProjectItem[] = [
   {
@@ -206,6 +223,24 @@ async function fetchProjects() {
   return normalizeProjects((data ?? []).map(mapRowToProject));
 }
 
+async function fetchSiteContent(): Promise<SiteContent> {
+  if (!supabase || !isSupabaseConfigured) {
+    return emptySiteContent;
+  }
+
+  const { data, error } = await supabase
+    .from("site_content")
+    .select("content")
+    .eq("id", SITE_CONTENT_ID)
+    .maybeSingle();
+
+  if (error) {
+    throw error;
+  }
+
+  return data ? parseSiteContent(data.content) : emptySiteContent;
+}
+
 async function invokeAdminJson<TResponse>(
   adminSession: string,
   body: Record<string, unknown>,
@@ -267,6 +302,9 @@ async function invokeAdminUpload(adminSession: string, files: File[]) {
 
 export function ProjectsProvider({ children }: { children: ReactNode }) {
   const [projects, setProjects] = useState<ProjectItem[]>(seedProjects);
+  const [siteContent, setSiteContent] = useState<SiteContent>(emptySiteContent);
+  const [siteContentLoaded, setSiteContentLoaded] = useState(false);
+  const [siteContentError, setSiteContentError] = useState("");
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState("");
   const [isAdminAuthenticated, setIsAdminAuthenticated] = useState(false);
@@ -295,7 +333,21 @@ export function ProjectsProvider({ children }: { children: ReactNode }) {
       }
     };
 
+    const loadSiteContent = async () => {
+      try {
+        setSiteContent(await fetchSiteContent());
+        setSiteContentError("");
+      } catch {
+        setSiteContentError(
+          "Site content could not be loaded. Check the site_content table and its public read policy.",
+        );
+      } finally {
+        setSiteContentLoaded(true);
+      }
+    };
+
     void load();
+    void loadSiteContent();
   }, []);
 
   const login = async ({ username, password }: AdminCredentials) => {
@@ -336,6 +388,32 @@ export function ProjectsProvider({ children }: { children: ReactNode }) {
     }
 
     return invokeAdminUpload(adminSession, files);
+  };
+
+  const saveSiteContent = async (
+    locale: Locale,
+    section: ManagedContentSection,
+    value: ManagedContentValue,
+  ) => {
+    if (!isManagedContentValue(locale, section, value)) {
+      throw new Error(`Invalid ${section} content for ${locale}.`);
+    }
+
+    const nextContent: SiteContent = {
+      ...siteContent,
+      [locale]: {
+        ...siteContent[locale],
+        [section]: value,
+      },
+    };
+
+    await invokeAdminJson(adminSession, {
+      action: "update-site-content",
+      content: nextContent,
+    });
+
+    setSiteContent(nextContent);
+    setSiteContentError("");
   };
 
   const addProject = async (project: Omit<ProjectItem, "id">) => {
@@ -447,6 +525,9 @@ export function ProjectsProvider({ children }: { children: ReactNode }) {
   const value = useMemo(
     () => ({
       projects,
+      siteContent,
+      siteContentLoaded,
+      siteContentError,
       isLoading,
       error,
       supabaseConfigured: isSupabaseConfigured,
@@ -460,9 +541,20 @@ export function ProjectsProvider({ children }: { children: ReactNode }) {
       updateProject,
       deleteProject,
       uploadImages,
+      saveSiteContent,
       getProjectBySlug,
     }),
-    [projects, isLoading, error, isAdminAuthenticated, isLoginOpen, adminSession],
+    [
+      projects,
+      siteContent,
+      siteContentLoaded,
+      siteContentError,
+      isLoading,
+      error,
+      isAdminAuthenticated,
+      isLoginOpen,
+      adminSession,
+    ],
   );
 
   return (
