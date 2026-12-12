@@ -1,103 +1,83 @@
-import { ArrowRight, Bot, BookOpenCheck, Code2, Handshake } from "lucide-react";
-import { motion } from "motion/react";
+import { ArrowDown, ArrowRight, Bot, Code2, ExternalLink, Handshake, Lightbulb, Settings2, Users, BookOpenCheck } from "lucide-react";
 import { Link } from "react-router-dom";
-
 import { buttonVariants } from "@/components/ui/Button";
 import { useTranslations } from "@/i18n/I18nProvider";
 import { appRoutes } from "@/i18n/routes";
 
-const ftcIcons = [Bot, BookOpenCheck, Code2, Handshake] as const;
+const programUrl = "https://www.firstinspires.org/programs/ftc/";
+const teamListing = "https://ftcturkiye.org/2026-2027-ftc-2-piri-reis-turnuvasi/";
 
 export function Ftc() {
   const { locale, localizedPath, messages } = useTranslations();
-  const ftc = messages.about.ftc;
-  const featureParagraphs = ftc.paragraphs.slice(2);
+  const text = (tr: string, en: string) => locale === "tr" ? tr : en;
+  const heading = "font-heading text-2xl font-bold leading-tight sm:text-3xl md:text-4xl";
+  const copy = "text-base leading-8 text-muted-foreground";
+  const label = "mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-blue-400";
+  const steps = [
+    { icon: Lightbulb, title: text("Görevi çözümle", "Understand the challenge"), body: text("Her sezon yeni bir oyun açıklanır. Takımlar görevleri ve kuralları inceleyip robotlarının neleri yapacağına karar verir. Strateji, en başından tasarıma yön verir.", "A new game is released each season. Teams examine the tasks and rules, then decide what their robot should do. Strategy informs the design from the start.") },
+    { icon: Settings2, title: text("Mekanizmayı geliştir", "Develop the mechanism"), body: text("Şasi ve görev mekanizmaları tasarlanır, parçalar bir araya getirilir. Prototiplerle hareket, erişim ve dayanıklılık denenir. Yeniden kullanılabilen parçalar, farklı çözümleri sınamayı kolaylaştırır.", "Teams design the chassis and mechanisms, then assemble the robot. Prototypes test movement, reach and durability. Reusable parts make it easier to explore different solutions.") },
+    { icon: Code2, title: text("Robotu programla", "Program the robot"), body: text("Motorlar, servolar ve sensörler yazılımla birlikte çalışır. Otonom hareketler ile sürücü kontrolleri ayrı ayrı geliştirilir. Java veya blok tabanlı programlama araçlarıyla robot davranışları tanımlanabilir.", "Software connects motors, servos and sensors. Autonomous actions and driver controls are developed separately. Teams can define robot behavior using Java or block-based programming tools.") },
+    { icon: BookOpenCheck, title: text("Test et ve anlat", "Test and explain"), body: text("Robot görev senaryolarında tekrar tekrar denenir. Tasarım kararları, test bulguları ve yapılan iyileştirmeler kaydedilir. Takım bu süreci jüri görüşmesinde ve sezonun istediği belgelerle anlatır.", "Teams repeatedly test the robot against task scenarios. They document design decisions, test findings and improvements, then explain their work in judging interviews and the season’s required submissions.") },
+  ];
+  const outcomes = [
+    { icon: Settings2, title: text("Uygulamalı mühendislik", "Hands-on engineering"), body: text("Bir mekanizmanın neden çalıştığını anlamak, ölçmek ve iyileştirmek; teoriyi somut bir sisteme dönüştürür.", "Understanding, measuring and improving a mechanism turns theory into a working system.") },
+    { icon: Users, title: text("Ortak sorumluluk", "Shared responsibility"), body: text("Planlama, görev paylaşımı, bütçe ve iletişim; robotun geliştirilmesi kadar takımın sürdürülebilirliği için de önemlidir.", "Planning, task allocation, budgets and communication support both robot development and the team’s sustainability.") },
+    { icon: Handshake, title: text("Paylaşılan bilgi", "Shared knowledge"), body: text("Takımlar sahada yarışırken deneyimlerini paylaşır. Topluluğa katkı, mühendislik süreci ve takım çalışması da değerlendirmelerin parçasıdır.", "Teams compete while sharing experience. Community contributions, the engineering process and teamwork are also part of evaluation.") },
+  ];
 
-  return (
-    <section className="bg-background pb-24 pt-28 md:pt-32">
-      <div className="container mx-auto px-4">
-        <motion.header
-          initial={{ opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          className="relative mb-16 overflow-hidden rounded-[2rem] border border-primary/20 bg-card/70 px-6 py-14 sm:px-10 sm:py-16 lg:py-20"
-        >
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full bg-primary/20 blur-3xl"
-          />
-          <div className="relative mx-auto max-w-4xl text-center">
-            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.24em] text-primary">
-              FIRST TECH CHALLENGE
-            </p>
-            <h1 className="mb-5 font-hero text-3xl font-bold italic leading-tight sm:text-4xl md:text-5xl lg:text-6xl">
-              {ftc.title} <span className="text-primary">{ftc.highlight}</span>
-            </h1>
-            <p className="mx-auto max-w-3xl text-lg leading-relaxed text-foreground/90 sm:text-xl">
-              {ftc.paragraphs[0]}
-            </p>
-            <p className="mx-auto mt-5 max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-              {ftc.paragraphs[1]}
-            </p>
+  return <article className="bg-background pb-20 pt-28 md:pt-32">
+    <div className="container mx-auto max-w-6xl px-4 sm:px-6">
+      <header className="overflow-hidden rounded-3xl border border-primary/20 bg-card/60">
+        <div className="grid items-center lg:grid-cols-[1.15fr_1fr]">
+          <div className="p-7 sm:p-10 lg:py-14">
+            <p className={label}>FIRST Tech Challenge</p>
+            <h1 className="mb-5 font-hero text-4xl font-bold italic leading-tight sm:text-5xl">FTC <span className="text-blue-400">{text("NEDİR?", "EXPLAINED")}</span></h1>
+            <p className="mb-4 text-lg leading-8 text-foreground">{text("Kompakt bir robot üzerinde tasarım, yazılım ve stratejiyi buluşturan mühendislik deneyimi.", "An engineering experience bringing design, code and strategy together on a compact robot.")}</p>
+            <p className={copy}>{text("FIRST Tech Challenge, 12–18 yaş grubundaki öğrencilerin mentor rehberliğinde robot tasarladığı, ürettiği ve programladığı uluslararası bir robotik programıdır. Her sezonun yeni oyununda takımlar, robotlarını ittifaklar halinde yarıştırır.", "FIRST Tech Challenge is an international robotics program for students aged 12–18. With mentor guidance, teams design, build and program robots to compete in alliances in a new game each season.")}</p>
+            <a href="#ftc-process" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-blue-400">{text("Süreç nasıl işliyor?", "How does it work?")}<ArrowDown size={16}/></a>
           </div>
-        </motion.header>
-
-        <section aria-labelledby="ftc-experience-title">
-          <div className="mx-auto mb-10 max-w-3xl text-center">
-            <h2
-              id="ftc-experience-title"
-              className="mb-4 font-heading text-3xl font-bold sm:text-4xl"
-            >
-              {locale === "tr" ? "FTC'DE" : "ENGINEERING IN"}{" "}
-              <span className="text-primary">
-                {locale === "tr" ? "MÜHENDİSLİK DENEYİMİ" : "FTC"}
-              </span>
-            </h2>
-          </div>
-
-          <div className="grid gap-4 sm:grid-cols-2">
-            {featureParagraphs.map((paragraph, index) => {
-              const Icon = ftcIcons[index] ?? Bot;
-
-              return (
-                <motion.article
-                  key={paragraph}
-                  initial={{ opacity: 0, y: 18 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.4, delay: index * 0.06 }}
-                  className="flex gap-4 rounded-2xl border border-primary/12 bg-card/65 p-5 sm:p-6"
-                >
-                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-primary/20 bg-primary/10">
-                    <Icon className="h-5 w-5 text-primary" />
-                  </span>
-                  <p className="text-base leading-7 text-muted-foreground">
-                    {paragraph}
-                  </p>
-                </motion.article>
-              );
-            })}
-          </div>
-        </section>
-
-        <div className="mt-14 flex flex-wrap justify-center gap-3">
-          <Link
-            to={localizedPath(appRoutes.gallery)}
-            className={buttonVariants({ className: "h-10 px-4" })}
-          >
-            {messages.navbar.links.gallery}
-            <ArrowRight className="h-4 w-4" />
-          </Link>
-          <Link
-            to={localizedPath(appRoutes.join)}
-            className={buttonVariants({
-              variant: "outline",
-              className: "h-10 px-4",
-            })}
-          >
-            {messages.navbar.join}
-          </Link>
+          <figure className="m-6 rounded-2xl border border-primary/20 bg-background/50 p-6 sm:m-8 sm:p-8">
+            <p className="mb-6 text-center text-xs uppercase tracking-[0.15em] text-muted-foreground">{text("ROBOTTAN OYUN PLANINA", "FROM ROBOT TO GAME PLAN")}</p>
+            <div className="flex justify-center"><div className="rounded-2xl border border-blue-400/25 bg-blue-400/5 p-7 text-blue-400"><Bot size={80} strokeWidth={1.2} aria-hidden="true"/></div></div>
+            <div className="my-6 grid grid-cols-2 gap-3"><div className="rounded-xl border border-primary/20 p-4"><Code2 size={22} className="mb-3 text-blue-400" aria-hidden="true"/><p className="mb-1 text-sm font-bold">AUTO</p><p className="text-sm leading-6 text-muted-foreground">{text("Önceden programlanan hareketler", "Pre-programmed robot actions")}</p></div><div className="rounded-xl border border-primary/20 p-4"><Users size={22} className="mb-3 text-blue-400" aria-hidden="true"/><p className="mb-1 text-sm font-bold">TELEOP</p><p className="text-sm leading-6 text-muted-foreground">{text("Sürücülerin yönettiği hareketler", "Actions controlled by the drivers")}</p></div></div>
+            <figcaption className="text-center text-xs leading-6 text-muted-foreground">{text("Aynı robot, iki kontrol yaklaşımı. Şematik anlatım.", "One robot, two control approaches. Conceptual illustration.")}</figcaption>
+          </figure>
         </div>
-      </div>
-    </section>
-  );
+        <div className="grid border-t border-primary/15 sm:grid-cols-3">{[
+          [text("Kimler katılır?", "Who takes part?"), text("12–18 yaş grubundaki öğrenciler; koç ve mentor desteğiyle.", "Students aged 12–18, supported by coaches and mentors.")],
+          [text("Ne geliştirilir?", "What do teams build?"), text("Mekanik, elektronik ve yazılımı birleştiren bir yarışma robotu.", "A competition robot combining mechanics, electronics and software.")],
+          [text("Ne değişir?", "What changes?"), text("Her sezon yeni oyun; yeni görevler, tasarımlar ve stratejiler.", "A new game each season brings new tasks, designs and strategies.")],
+        ].map(([title,body])=><div key={title} className="border-b border-primary/10 p-6 sm:border-b-0 sm:border-r last:border-0"><h2 className="mb-2 text-sm font-bold">{title}</h2><p className="text-sm leading-7 text-muted-foreground">{body}</p></div>)}</div>
+      </header>
+
+      <section id="ftc-process" aria-labelledby="ftc-process-title" className="scroll-mt-28 py-16 md:py-20">
+        <p className={label}>01 / {text("FİKİRDEN ROBOTA", "FROM IDEA TO ROBOT")}</p><h2 id="ftc-process-title" className={heading}>{text("Bir FTC robotu nasıl gelişir?", "How does an FTC robot develop?")}</h2>
+        <p className={`${copy} mt-4 max-w-3xl`}>{text("Tasarım, üretim ve yazılım birbirinden kopuk işler değildir. Bir testte ortaya çıkan sorun mekanizmayı, kontrol yazılımını ya da oyun planını yeniden düşünmeyi gerektirebilir. Bu nedenle geliştirme süreci deneme ve iyileştirmeyle ilerler.", "Design, fabrication and software are connected. A test may reveal the need to rethink a mechanism, control code or game plan. Development therefore advances through testing and refinement.")}</p>
+        <ol className="mt-9 grid gap-4 md:grid-cols-2">{steps.map(({icon:Icon,title,body},i)=><li key={title} className="rounded-2xl border border-primary/15 bg-card/40 p-6"><div className="mb-4 flex items-center justify-between"><Icon className="h-6 w-6 text-blue-400" aria-hidden="true"/><span className="font-heading text-sm text-muted-foreground">0{i+1}</span></div><h3 className="mb-3 text-xl font-bold">{title}</h3><p className={copy}>{body}</p></li>)}</ol>
+      </section>
+
+      <section aria-labelledby="ftc-event-title" className="grid gap-8 border-y border-primary/15 py-12 lg:grid-cols-[.8fr_1.2fr]">
+        <div><p className={label}>02 / {text("TURNUVA DENEYİMİ", "THE EVENT EXPERIENCE")}</p><h2 id="ftc-event-title" className={heading}>{text("Robot çalışır. Takım karar verir.", "The robot runs. The team decides.")}</h2><p className={`${copy} mt-5`}>{text("FTC, robotun görevleri yapabilmesi kadar takımın bu yetenekleri sahada nasıl kullandığıyla da ilgilidir. Teknik hazırlık, sürüş pratiği ve ittifak içi iletişim bir araya gelir.", "FTC is about how teams use their robot’s capabilities on the field. Technical preparation, driver practice and communication within the alliance work together.")}</p></div>
+        <div className="space-y-6">{[
+          [text("Otonom bölüm", "Autonomous period"), text("Robot, sürücü girdisi olmadan programını uygular. Sensörlerden alınan bilgiler ve önceden tanımlanan hareketler görevlerin gerçekleştirilmesinde kullanılır.", "The robot executes its program without driver input. Sensor feedback and predefined movements help it carry out tasks.")],
+          [text("Sürücü kontrollü bölüm", "Driver-controlled period"), text("Sürücüler oyun kumandalarıyla robotu ve mekanizmalarını yönetir. Kullanışlı kontroller ve tekrar edilebilir hareketler, sahadaki kararların uygulanmasını kolaylaştırır.", "Drivers use gamepads to control the robot and its mechanisms. Usable controls and repeatable movements help put decisions into action.")],
+          [text("İttifak ve jüri görüşmesi", "Alliance play and judging"), text("Takımlar ittifak ortaklarıyla görev paylaşımı yapar. Jüri görüşmesinde ise robotun nasıl geliştirildiğini, tasarım kararlarını ve takım çalışmalarını anlatır. Güncel maç kuralları ve değerlendirme ölçütleri sezonun resmi kaynaklarında yayımlanır.", "Teams coordinate tasks with alliance partners. In judging interviews, they explain development, design choices and team activities. Current match rules and judging criteria are published in the official season resources.")],
+        ].map(([title,body])=><div key={title}><h3 className="mb-2 text-lg font-bold">{title}</h3><p className={copy}>{body}</p></div>)}</div>
+      </section>
+
+      <section aria-labelledby="ftc-outcomes-title" className="py-16"><p className={label}>03 / {text("SÜRECİN KAZANDIRDIKLARI", "WHAT THE PROCESS BUILDS")}</p><h2 id="ftc-outcomes-title" className={heading}>{text("Sonuç, robotun ötesine uzanır.", "The outcome extends beyond the robot.")}</h2><div className="mt-7 grid gap-6 md:grid-cols-3">{outcomes.map(({icon:Icon,title,body})=><div key={title} className="border-l-2 border-blue-400/40 pl-5"><Icon className="mb-4 h-6 w-6 text-blue-400" aria-hidden="true"/><h3 className="mb-2 text-lg font-bold">{title}</h3><p className={copy}>{body}</p></div>)}</div></section>
+
+      <section aria-labelledby="ftc-itobot-title" className="overflow-hidden rounded-3xl border border-primary/20 bg-card/55">
+        <div className="grid lg:grid-cols-[.75fr_1.25fr]">
+          <div className="flex flex-col justify-center border-b border-primary/15 bg-primary/5 p-8 sm:p-10 lg:border-b-0 lg:border-r"><p className={label}>{text("İTOBOT’UN FTC ALT TAKIMI", "ITOBOT’S FTC SUBTEAM")}</p><p className="font-heading text-5xl font-bold text-blue-400 sm:text-6xl">38450</p><p className="mt-3 text-xl font-semibold">ITOBOT RC</p><div className="mt-8 space-y-3 border-t border-primary/20 pt-6 text-sm"><p className="flex justify-between gap-4"><span className="text-muted-foreground">FRC</span><span>İTOBOT · 6038</span></p><p className="flex justify-between gap-4"><span className="text-muted-foreground">FTC</span><span>ITOBOT RC · 38450</span></p></div></div>
+          <div className="p-7 sm:p-10"><p className={label}>04 / {text("BU YOLCULUKTA BİZ", "OUR PLACE IN THIS JOURNEY")}</p><h2 id="ftc-itobot-title" className={heading}>ITOBOT RC <span className="text-blue-400">#38450</span></h2><p className={`${copy} mt-5`}>{text("ITOBOT RC #38450, İTOBOT ailesinin FIRST Tech Challenge alt takımıdır. FRC’de 6038 numarasıyla yer alan takımımızın üretme ve birlikte öğrenme kültürünü FTC’de sürdürüyoruz.", "ITOBOT RC #38450 is the FIRST Tech Challenge subteam of the ITOBOT family. We carry the culture of building and learning together from our FRC team, number 6038, into FTC.")}</p><p className={`${copy} mt-4`}>{text("Bizim için FTC; mekanik bir fikri denemek, yazılımla çalıştırmak ve sahada geliştirmek için bir alan. Robotu tek bir disiplinin işi olarak görmüyor; tasarım, elektronik, kod ve stratejiyi birlikte ele alıyoruz.", "For us, FTC is a space to try a mechanical idea, bring it to life through code and refine it on the field. We connect design, electronics, programming and strategy throughout development.")}</p><p className={`${copy} mt-4`}>{text("FTC Türkiye’nin resmi turnuva listesinde İstanbul’dan ITOBOT RC adı ve 38450 takım numarasıyla yer alıyoruz.", "FTC Türkiye’s official event roster lists us as ITOBOT RC, team 38450, from İstanbul.")}</p><a href={teamListing} target="_blank" rel="noreferrer" className="mt-6 inline-flex items-center gap-2 text-sm text-blue-400">{text("Resmi takım kaydını incele", "View the official team listing")}<ExternalLink size={14}/></a></div>
+        </div>
+      </section>
+
+      <section aria-labelledby="ftc-resources-title" className="mt-12 rounded-2xl border border-primary/15 p-6 sm:p-8"><h2 id="ftc-resources-title" className="mb-3 text-xl font-bold">{text("Oyun yenilenir, öğrenme devam eder.", "The game evolves. Learning continues.")}</h2><p className={copy}>{text("Sezonun oyun görevleri, teknik sınırları ve jüri gereklilikleri değişebilir. En güncel bilgiler için FIRST’ün resmi kaynaklarını ve FTC Türkiye duyurularını takip edebilirsiniz.", "Game tasks, technical limits and judging requirements can change by season. Follow official FIRST resources and FTC Türkiye announcements for current information.")}</p><div className="mt-5 flex flex-wrap gap-x-7 gap-y-3"><a href="https://ftc-resources.firstinspires.org/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-sm text-blue-400">{text("FIRST sezon kaynakları", "FIRST season resources")}<ExternalLink size={14}/></a><a href="https://ftcturkiye.org/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-sm text-blue-400">FTC Türkiye<ExternalLink size={14}/></a></div></section>
+
+      <div className="mt-12 flex flex-wrap items-center justify-between gap-5 rounded-2xl border border-primary/20 bg-card/50 p-6"><div><h2 className="mb-2 text-xl font-bold">{text("Bu deneyimin bir parçası ol.", "Be part of the experience.")}</h2><p className="text-sm text-muted-foreground">{text("Üretmek, öğrenmek ve birlikte gelişmek için İTOBOT’a katıl.", "Join ITOBOT to build, learn and grow together.")}</p></div><Link to={localizedPath(appRoutes.join)} className={buttonVariants()}>{messages.navbar.join}<ArrowRight size={16}/></Link></div>
+      <aside aria-label={text("Kaynaklar", "Sources")} className="mt-8 border-t border-primary/15 pt-5 text-xs leading-7 text-muted-foreground"><p className="font-semibold">{text("Bilgi kaynakları", "Information sources")}</p><div className="flex flex-wrap gap-x-5"><a href={programUrl} target="_blank" rel="noreferrer" className="underline underline-offset-4">FIRST · FTC</a><a href="https://ftc-docs.firstinspires.org/en/latest/overview/ftcoverview.html" target="_blank" rel="noreferrer" className="underline underline-offset-4">{text("FTC program rehberi", "FTC program overview")}</a><a href="https://ftc-docs.firstinspires.org/en/latest/programming_resources/shared/control_system_intro/The-FTC-Control-System.html" target="_blank" rel="noreferrer" className="underline underline-offset-4">{text("FTC kontrol sistemi", "FTC control system")}</a></div></aside>
+    </div>
+  </article>;
 }
